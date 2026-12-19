@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexique 1000 — French Vocabulary Flashcards & Quiz</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+      --radius: 16px;
+      --shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.35), 0 8px 10px -6px rgba(0, 0, 0, 0.25);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #1e3a8a 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 24px;
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand span.badge {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: transform 0.1s ease, background 0.2s ease, opacity 0.2s ease;
+    }
+
+    button:active { transform: scale(0.97); }
+
+    .btn-ghost {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text);
+    }
+    .btn-ghost:hover { background: rgba(148, 163, 184, 0.22); }
+    .btn-ghost.active { background: var(--primary); color: #fff; }
+
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-success { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.35); }
+    .btn-success:hover { background: rgba(16, 185, 129, 0.3); }
+
+    .btn-warning { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.35); }
+    .btn-warning:hover { background: rgba(245, 158, 11, 0.3); }
+
+    main {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 12px;
+      padding: 12px 16px;
+    }
+
+    .stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-value { font-size: 1.4rem; font-weight: 800; margin-top: 2px; }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    select, input[type="text"], textarea {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font: inherit;
+    }
+
+    /* 3D Flashcard */
+    .stage {
+      perspective: 1200px;
+      width: 100%;
+      min-height: 310px;
+    }
+
+    .card-3d {
+      position: relative;
+      width: 100%;
+      min-height: 310px;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .card-3d.flipped { transform: rotateY(180deg); }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .card-back { transform: rotateY(180deg); }
+
+    .deck-pill {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.18);
+      color: #93c5fd;
+      font-weight: 600;
+    }
+
+    .status-pill {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .status-pill.mastered { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+    .status-pill.learning { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+
+    .word-main { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; letter-spacing: -0.02em; }
+    .word-ipa { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1rem; }
+    .word-example { font-size: 1.05rem; color: #cbd5e1; max-width: 560px; }
+    .hint-text { font-size: 0.82rem; color: var(--muted); position: absolute; bottom: 14px; }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .shortcuts {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    kbd {
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-size: 0.75rem;
+      font-family: ui-monospace, monospace;
+    }
+
+    /* Quiz Mode */
+    .quiz-panel {
+      background: var(--surface);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .option-btn {
+      background: rgba(15, 23, 42, 0.65);
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 1rem;
+    }
+    .option-btn:hover:not(:disabled) { border-color: var(--primary); background: rgba(59, 130, 246, 0.12); }
+    .option-btn.correct { background: rgba(16, 185, 129, 0.25); border-color: var(--success); color: #6ee7b7; }
+    .option-btn.wrong { background: rgba(239, 68, 68, 0.25); border-color: var(--danger); color: #fca5a5; }
+
+    .accent-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .accent-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 6px 10px;
+      font-size: 0.95rem;
+      border-radius: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: var(--radius);
+      max-width: 640px;
+      width: 100%;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span>Lexique 1000</span>
+      <span class="badge">FR → EN</span>
+    </div>
+    <div class="nav-actions">
+      <button id="modeFlashcards" class="btn-ghost active" type="button">Flashcards</button>
+      <button id="modeQuiz" class="btn-ghost" type="button">Quiz</button>
+      <button id="btnOpenImport" class="btn-ghost" type="button">Import 1000+</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-label">Total Words</div>
+        <div class="stat-value" id="statTotal">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Mastered</div>
+        <div class="stat-value" id="statMastered" style="color: var(--success);">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Still Learning</div>
+        <div class="stat-value" id="statLearning" style="color: var(--warning);">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Completion</div>
+        <div class="stat-value" id="statPct">0%</div>
+      </div>
+    </section>
+
+    <section class="controls-row">
+      <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+        <select id="deckFilter" aria-label="Filter by deck">
+          <option value="ALL">All Decks</option>
+        </select>
+        <select id="statusFilter" aria-label="Filter by status">
+          <option value="ALL">All Statuses</option>
+          <option value="NEW">New / Unseen</option>
+          <option value="LEARNING">Still Learning</option>
+          <option value="MASTERED">Mastered</option>
+        </select>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button id="btnShuffle" class="btn-ghost" type="button">Shuffle</button>
+        <button id="btnResetProgress" class="btn-ghost" type="button">Reset Progress</button>
+      </div>
+    </section>
+
+    <!-- FLASHCARDS VIEW -->
+    <section id="viewFlashcards">
+      <div class="stage">
+        <div id="flashcard" class="card-3d" tabindex="0" role="button" aria-label="Flip flashcard">
+          <div class="card-face card-front">
+            <span class="deck-pill" id="cardDeck">Core</span>
+            <span class="status-pill" id="cardStatus">New</span>
+            <div class="word-main" id="cardFr">—</div>
+            <div class="word-ipa" id="cardIpa"></div>
+            <button id="btnAudio" class="btn-ghost" type="button" style="margin-top:6px;">🔊 Listen (A)</button>
+            <div class="hint-text">Click or press Space to flip</div>
+          </div>
+          <div class="card-face card-back">
+            <span class="deck-pill" id="cardDeckBack">Core</span>
+            <div class="word-main" id="cardEn">—</div>
+            <div class="word-example" id="cardExFr"></div>
+            <div class="word-example" id="cardExEn" style="color: var(--muted); font-size:0.95rem;"></div>
+            <div class="hint-text" id="cardCounter">1 / 1</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-row" style="margin-top:18px;">
+        <button id="btnPrev" class="btn-ghost" type="button">← Prev</button>
+        <button id="btnLearning" class="btn-warning" type="button">Still Learning (L)</button>
+        <button id="btnMastered" class="btn-success" type="button">Mastered (M)</button>
+        <button id="btnNext" class="btn-primary" type="button">Next →</button>
+      </div>
+
+      <p class="shortcuts" style="margin-top:12px;">
+        Shortcuts: <kbd>Space</kbd> Flip &nbsp; <kbd>A</kbd> Audio &nbsp; <kbd>M</kbd> Mastered &nbsp; <kbd>L</kbd> Learning &nbsp; <kbd>←</kbd>/<kbd>→</kbd> Navigate
+      </p>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="viewQuiz" class="hidden">
+      <div class="quiz-panel">
+        <div class="controls-row">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <select id="quizType" aria-label="Quiz type">
+              <option value="mc">Multiple Choice</option>
+              <option value="type">Type Answer</option>
+            </select>
+            <select id="quizDir" aria-label="Quiz direction">
+              <option value="fr-en">French → English</option>
+              <option value="en-fr">English → French</option>
+            </select>
+          </div>
+          <div id="quizScore" style="font-weight:700; color:#93c5fd;">Score: 0 / 0</div>
+        </div>
+
+        <div style="text-align:center; padding:12px 0;">
+          <div class="stat-label" id="quizPromptLabel">Translate to English</div>
+          <div class="word-main" id="quizWord" style="margin-top:6px;">—</div>
+          <button id="btnQuizAudio" class="btn-ghost" type="button" style="margin-top:8px;">🔊 Listen</button>
+        </div>
+
+        <div id="quizMcOptions" class="options-grid"></div>
+
+        <div id="quizTypeArea" class="hidden" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; gap:8px;">
+            <input id="quizInput" type="text" placeholder="Type your answer..." style="flex:1;" autocomplete="off" />
+            <button id="btnQuizSubmit" class="btn-primary" type="button">Check</button>
+          </div>
+          <div class="accent-bar" id="accentBar"></div>
+        </div>
+
+        <div id="quizFeedback" style="min-height:24px; font-weight:600; text-align:center;"></div>
+        <div style="display:flex; justify-content:center;">
+          <button id="btnQuizNext" class="btn-ghost" type="button">Next Question →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- IMPORT MODAL -->
+  <div id="importModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+    <div class="modal">
+      <h2 id="importTitle">Import Custom Words (CSV / TSV / JSON)</h2>
+      <p style="font-size:0.9rem; color:var(--muted);">
+        Paste CSV/TSV lines (<code>french,english,deck,ipa,example_fr,example_en</code>) or a JSON array of objects, or upload a file. Imported words are saved locally in your browser.
+      </p>
+      <input id="importFile" type="file" accept=".csv,.tsv,.json,.txt" />
+      <textarea id="importText" rows="7" placeholder="bonjour,hello,Core Essentials,/bɔ̃.ʒuʁ/,Bonjour ! Comment ça va ?,Hello! How are you?"></textarea>
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button id="btnImportCancel" class="btn-ghost" type="button">Cancel</button>
+        <button id="btnImportMerge" class="btn-primary" type="button">Import &amp; Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_WORDS = [
+      // Core Essentials
+      { fr: "bonjour", en: "hello / good morning", deck: "Core Essentials", ipa: "/bɔ̃.ʒuʁ/", exFr: "Bonjour, comment allez-vous ?", exEn: "Hello, how are you?" },
+      { fr: "merci", en: "thank you", deck: "Core Essentials", ipa: "/mɛʁ.si/", exFr: "Merci beaucoup pour votre aide.", exEn: "Thank you very much for your help." },
+      { fr: "oui", en: "yes", deck: "Core Essentials", ipa: "/wi/", exFr: "Oui, c'est exact.", exEn: "Yes, that's right." },
+      { fr: "non", en: "no", deck: "Core Essentials", ipa: "/nɔ̃/", exFr: "Non, je ne crois pas.", exEn: "No, I don't think so." },
+      { fr: "s'il vous plaît", en: "please", deck: "Core Essentials", ipa: "/sil vu plɛ/", exFr: "Un café, s'il vous plaît.", exEn: "A coffee, please." },
+      { fr: "excusez-moi", en: "excuse me", deck: "Core Essentials", ipa: "/ɛk.sky.ze mwa/", exFr: "Excusez-moi, où est la gare ?", exEn: "Excuse me, where is the station?" },
+      { fr: "au revoir", en: "goodbye", deck: "Core Essentials", ipa: "/o ʁə.vwaʁ/", exFr: "Au revoir et à bientôt !", exEn: "Goodbye and see you soon!" },
+      { fr: "pardon", en: "sorry / pardon", deck: "Core Essentials", ipa: "/paʁ.dɔ̃/", exFr: "Pardon, je suis en retard.", exEn: "Sorry, I am late." },
+      { fr: "comment", en: "how", deck: "Core Essentials", ipa: "/kɔ.mɑ̃/", exFr: "Comment t'appelles-tu ?", exEn: "What is your name?" },
+      { fr: "pourquoi", en: "why", deck: "Core Essentials", ipa: "/puʁ.kwa/", exFr: "Pourquoi es-tu parti ?", exEn: "Why did you leave?" },
+      { fr: "quand", en: "when", deck: "Core Essentials", ipa: "/kɑ̃/", exFr: "Quand arrive le train ?", exEn: "When does the train arrive?" },
+      { fr: "où", en: "where", deck: "Core Essentials", ipa: "/u/", exFr: "Où habites-tu ?", exEn: "Where do you live?" },
+      { fr: "qui", en: "who", deck: "Core Essentials", ipa: "/ki/", exFr: "Qui est à la porte ?", exEn: "Who is at the door?" },
+      { fr: "quoi", en: "what", deck: "Core Essentials", ipa: "/kwa/", exFr: "De quoi parles-tu ?", exEn: "What are you talking about?" },
+      { fr: "combien", en: "how much / how many", deck: "Core Essentials", ipa: "/kɔ̃.bjɛ̃/", exFr: "Combien ça coûte ?", exEn: "How much does it cost?" },
+
+      // Verbs & Actions
+      { fr: "être", en: "to be", deck: "Verbs & Actions", ipa: "/ɛtʁ/", exFr: "Je suis content d'être ici.", exEn: "I am happy to be here." },
+      { fr: "avoir", en: "to have", deck: "Verbs & Actions", ipa: "/a.vwaʁ/", exFr: "Nous avons un chien.", exEn: "We have a dog." },
+      { fr: "faire", en: "to do / to make", deck: "Verbs & Actions", ipa: "/fɛʁ/", exFr: "Qu'est-ce que tu fais ?", exEn: "What are you doing?" },
+      { fr: "aller", en: "to go", deck: "Verbs & Actions", ipa: "/a.le/", exFr: "Je vais au marché.", exEn: "I am going to the market." },
+      { fr: "dire", en: "to say / to tell", deck: "Verbs & Actions", ipa: "/diʁ/", exFr: "Il dit la vérité.", exEn: "He is telling the truth." },
+      { fr: "pouvoir", en: "to be able to / can", deck: "Verbs & Actions", ipa: "/pu.vwaʁ/", exFr: "Peux-tu m'aider ?", exEn: "Can you help me?" },
+      { fr: "vouloir", en: "to want", deck: "Verbs & Actions", ipa: "/vu.lwaʁ/", exFr: "Je veux apprendre le français.", exEn: "I want to learn French." },
+      { fr: "savoir", en: "to know (a fact)", deck: "Verbs & Actions", ipa: "/sa.vwaʁ/", exFr: "Je ne sais pas.", exEn: "I don't know." },
+      { fr: "voir", en: "to see", deck: "Verbs & Actions", ipa: "/vwaʁ/", exFr: "Je vois la mer.", exEn: "I see the sea." },
+      { fr: "venir", en: "to come", deck: "Verbs & Actions", ipa: "/və.niʁ/", exFr: "Elle vient demain.", exEn: "She is coming tomorrow." },
+      { fr: "prendre", en: "to take", deck: "Verbs & Actions", ipa: "/pʁɑ̃dʁ/", exFr: "Je prends le bus.", exEn: "I take the bus." },
+      { fr: "parler", en: "to speak / to talk", deck: "Verbs & Actions", ipa: "/paʁ.le/", exFr: "Tu parles très bien français.", exEn: "You speak French very well." },
+      { fr: "aimer", en: "to like / to love", deck: "Verbs & Actions", ipa: "/ɛ.me/", exFr: "J'aime courir le matin.", exEn: "I like running in the morning." },
+      { fr: "manger", en: "to eat", deck: "Verbs & Actions", ipa: "/mɑ̃.ʒe/", exFr: "Nous mangeons ensemble.", exEn: "We are eating together." },
+      { fr: "boire", en: "to drink", deck: "Verbs & Actions", ipa: "/bwaʁ/", exFr: "Il boit de l'eau.", exEn: "He is drinking water." },
+
+      // Nouns & Daily Life
+      { fr: "le temps", en: "time / weather", deck: "Nouns & Daily Life", ipa: "/lə tɑ̃/", exFr: "Je n'ai pas le temps.", exEn: "I don't have time." },
+      { fr: "le jour", en: "day", deck: "Nouns & Daily Life", ipa: "/lə ʒuʁ/", exFr: "C'est un beau jour.", exEn: "It is a beautiful day." },
+      { fr: "la maison", en: "house / home", deck: "Nouns & Daily Life", ipa: "/la mɛ.zɔ̃/", exFr: "La maison est calme.", exEn: "The house is quiet." },
+      { fr: "le travail", en: "work / job", deck: "Nouns & Daily Life", ipa: "/lə tʁa.vaj/", exFr: "Je commence le travail à neuf heures.", exEn: "I start work at nine o'clock." },
+      { fr: "l'eau", en: "water", deck: "Nouns & Daily Life", ipa: "/lo/", exFr: "L'eau est fraîche.", exEn: "The water is cool." },
+      { fr: "le pain", en: "bread", deck: "Nouns & Daily Life", ipa: "/lə pɛ̃/", exFr: "J'achète du pain frais.", exEn: "I buy fresh bread." },
+      { fr: "le livre", en: "book", deck: "Nouns & Daily Life", ipa: "/lə livʁ/", exFr: "Ce livre est passionnant.", exEn: "This book is fascinating." },
+      { fr: "la ville", en: "city / town", deck: "Nouns & Daily Life", ipa: "/la vil/", exFr: "J'habite dans une grande ville.", exEn: "I live in a big city." },
+      { fr: "l'ami", en: "friend", deck: "Nouns & Daily Life", ipa: "/la.mi/", exFr: "Mon ami arrive ce soir.", exEn: "My friend arrives tonight." },
+      { fr: "la famille", en: "family", deck: "Nouns & Daily Life", ipa: "/la fa.mij/", exFr: "Ma famille est très unie.", exEn: "My family is very close." },
+
+      // Adjectives & Descriptors
+      { fr: "grand", en: "big / tall", deck: "Adjectives & Descriptors", ipa: "/ɡʁɑ̃/", exFr: "Il a un grand jardin.", exEn: "He has a big garden." },
+      { fr: "petit", en: "small / little", deck: "Adjectives & Descriptors", ipa: "/pə.ti/", exFr: "Un petit café, merci.", exEn: "A small coffee, thanks." },
+      { fr: "bon", en: "good", deck: "Adjectives & Descriptors", ipa: "/bɔ̃/", exFr: "C'est une bonne idée.", exEn: "That's a good idea." },
+      { fr: "nouveau", en: "new", deck: "Adjectives & Descriptors", ipa: "/nu.vo/", exFr: "J'ai un nouveau projet.", exEn: "I have a new project." },
+      { fr: "beau", en: "beautiful / handsome", deck: "Adjectives & Descriptors", ipa: "/bo/", exFr: "Quel beau paysage !", exEn: "What a beautiful landscape!" },
+      { fr: "facile", en: "easy", deck: "Adjectives & Descriptors", ipa: "/fa.sil/", exFr: "L'exercice est facile.", exEn: "The exercise is easy." },
+      { fr: "difficile", en: "difficult / hard", deck: "Adjectives & Descriptors", ipa: "/di.fi.sil/", exFr: "C'est parfois difficile.", exEn: "It is sometimes difficult." },
+      { fr: "rapide", en: "fast / quick", deck: "Adjectives & Descriptors", ipa: "/ʁa.pid/", exFr: "Le train est rapide.", exEn: "The train is fast." },
+
+      // Connectors & Phrases
+      { fr: "mais", en: "but", deck: "Connectors & Phrases", ipa: "/mɛ/", exFr: "Je suis fatigué mais heureux.", exEn: "I am tired but happy." },
+      { fr: "parce que", en: "because", deck: "Connectors & Phrases", ipa: "/paʁs kə/", exFr: "Je reste parce qu'il pleut.", exEn: "I'm staying because it's raining." },
+      { fr: "donc", en: "so / therefore", deck: "Connectors & Phrases", ipa: "/dɔ̃k/", exFr: "Il fait froid, donc je prends un manteau.", exEn: "It's cold, so I'm taking a coat." },
+      { fr: "toujours", en: "always / still", deck: "Connectors & Phrases", ipa: "/tu.ʒuʁ/", exFr: "Elle est toujours à l'heure.", exEn: "She is always on time." },
+      { fr: "jamais", en: "never", deck: "Connectors & Phrases", ipa: "/ʒa.mɛ/", exFr: "Je n'oublie jamais.", exEn: "I never forget." },
+      { fr: "avec", en: "with", deck: "Connectors & Phrases", ipa: "/a.vɛk/", exFr: "Viens avec nous.", exEn: "Come with us." },
+      { fr: "sans", en: "without", deck: "Connectors & Phrases", ipa: "/sɑ̃/", exFr: "Un thé sans sucre.", exEn: "A tea without sugar." },
+      { fr: "aussi", en: "also / too", deck: "Connectors & Phrases", ipa: "/o.si/", exFr: "Moi aussi, j'aime ça.", exEn: "Me too, I like that." }
+    ];
+
+    const STORAGE_WORDS_KEY = "lexique1000_words_v1";
+    const STORAGE_PROGRESS_KEY = "lexique1000_progress_v1";
+
+    let words = JSON.parse(localStorage.getItem(STORAGE_WORDS_KEY) || "null") || DEFAULT_WORDS.slice();
+    let progress = JSON.parse(localStorage.getItem(STORAGE_PROGRESS_KEY) || "{}");
+    let filtered = [];
+    let currentIndex = 0;
+
+    let quizCurrent = null;
+    let quizCorrectCount = 0;
+    let quizTotalCount = 0;
+    let quizAnswered = false;
+
+    const $ = (id) => document.getElementById(id);
+
+    function saveWords() {
+      localStorage.setItem(STORAGE_WORDS_KEY, JSON.stringify(words));
+    }
+
+    function saveProgress() {
+      localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(progress));
+    }
+
+    function getStatus(word) {
+      return progress[word.fr] || "NEW";
+    }
+
+    function populateDeckOptions() {
+      const select = $("deckFilter");
+      const current = select.value;
+      const decks = [...new Set(words.map((w) => w.deck || "General"))].sort();
+      select.innerHTML = `<option value="ALL">All Decks (${words.length})</option>` +
+        decks.map((d) => `<option value="${d}">${d}</option>`).join("");
+      if ([...select.options].some((o) => o.value === current)) select.value = current;
+    }
+
+    function applyFilters() {
+      const deck = $("deckFilter").value;
+      const status = $("statusFilter").value;
+      filtered = words.filter((w) => {
+        const okDeck = deck === "ALL" || (w.deck || "General") === deck;
+        const okStatus = status === "ALL" || getStatus(w) === status;
+        return okDeck && okStatus;
+      });
+      if (currentIndex >= filtered.length) currentIndex = 0;
+      renderStats();
+      renderCard();
+    }
+
+    function renderStats() {
+      const total = words.length;
+      const mastered = words.filter((w) => getStatus(w) === "MASTERED").length;
+      const learning = words.filter((w) => getStatus(w) === "LEARNING").length;
+      const pct = total ? Math.round((mastered / total) * 100) : 0;
+      $("statTotal").textContent = total;
+      $("statMastered").textContent = mastered;
+      $("statLearning").textContent = learning;
+      $("statPct").textContent = `${pct}%`;
+    }
+
+    function renderCard() {
+      $("flashcard").classList.remove("flipped");
+      if (!filtered.length) {
+        $("cardDeck").textContent = "Empty";
+        $("cardDeckBack").textContent = "Empty";
+        $("cardStatus").textContent = "—";
+        $("cardStatus").className = "status-pill";
+        $("cardFr").textContent = "No cards match";
+        $("cardIpa").textContent = "";
+        $("cardEn").textContent = "Try changing your deck or status filter.";
+        $("cardExFr").textContent = "";
+        $("cardExEn").textContent = "";
+        $("cardCounter").textContent = "0 / 0";
+        return;
+      }
+
+      const w = filtered[currentIndex];
+      const st = getStatus(w);
+      $("cardDeck").textContent = w.deck || "General";
+      $("cardDeckBack").textContent = w.deck || "General";
+      $("cardStatus").textContent = st === "MASTERED" ? "Mastered" : st === "LEARNING" ? "Learning" : "New";
+      $("cardStatus").className = "status-pill " + (st === "MASTERED" ? "mastered" : st === "LEARNING" ? "learning" : "");
+      $("cardFr").textContent = w.fr;
+      $("cardIpa").textContent = w.ipa || "";
+      $("cardEn").textContent = w.en;
+      $("cardExFr").textContent = w.exFr ? `“${w.exFr}”` : "";
+      $("cardExEn").textContent = w.exEn || "";
+      $("cardCounter").textContent = `${currentIndex + 1} / ${filtered.length}`;
+    }
+
+    function speakFrench(text) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "fr-FR";
+      utter.rate = 0.92;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function setCardStatus(status) {
+      if (!filtered.length) return;
+      const w = filtered[currentIndex];
+      progress[w.fr] = status;
+      saveProgress();
+      renderStats();
+      renderCard();
+    }
+
+    function nextCard() {
+      if (!filtered.length) return;
+      currentIndex = (currentIndex + 1) % filtered.length;
+      renderCard();
+    }
+
+    function prevCard() {
+      if (!filtered.length) return;
+      currentIndex = (currentIndex - 1 + filtered.length) % filtered.length;
+      renderCard();
+    }
+
+    function shuffleFiltered() {
+      for (let i = filtered.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
+      }
+      currentIndex = 0;
+      renderCard();
+    }
+
+    // Quiz
+    function normalize(str) {
+      return (str || "").trim().toLowerCase().replace(/\s+/g, " ");
+    }
+
+    function loadQuizQuestion() {
+      const pool = filtered.length ? filtered : words;
+      if (!pool.length) return;
+      quizAnswered = false;
+      $("quizFeedback").textContent = "";
+      $("quizInput").value = "";
+      quizCurrent = pool[Math.floor(Math.random() * pool.length)];
+
+      const dir = $("quizDir").value;
+      const type = $("quizType").value;
+      const prompt = dir === "fr-en" ? quizCurrent.fr : quizCurrent.en;
+      const answer = dir === "fr-en" ? quizCurrent.en : quizCurrent.fr;
+
+      $("quizPromptLabel").textContent = dir === "fr-en" ? "Translate to English" : "Translate to French";
+      $("quizWord").textContent = prompt;
+      $("btnQuizAudio").classList.toggle("hidden", dir !== "fr-en");
+
+      if (type === "mc") {
+        $("quizMcOptions").classList.remove("hidden");
+        $("quizTypeArea").classList.add("hidden");
+        const distractors = [];
+        const candidates = words.filter((w) => w.fr !== quizCurrent.fr);
+        while (distractors.length < 3 && candidates.length) {
+          const idx = Math.floor(Math.random() * candidates.length);
+          const picked = candidates.splice(idx, 1)[0];
+          const val = dir === "fr-en" ? picked.en : picked.fr;
+          if (val !== answer && !distractors.includes(val)) distractors.push(val);
+        }
+        const opts = [answer, ...distractors].sort(() => Math.random() - 0.5);
+        $("quizMcOptions").innerHTML = "";
+        opts.forEach((opt) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-btn";
+          btn.textContent = opt;
+          btn.onclick = () => checkQuizAnswer(opt, answer, btn);
+          $("quizMcOptions").appendChild(btn);
+        });
+      } else {
+        $("quizMcOptions").classList.add("hidden");
+        $("quizTypeArea").classList.remove("hidden");
+        $("quizInput").focus();
+      }
+    }
+
+    function checkQuizAnswer(given, expected, btnEl) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+      quizTotalCount++;
+      const ok = normalize(given) === normalize(expected) ||
+        normalize(expected).split("/").map((s) => s.trim()).includes(normalize(given));
+      if (ok) {
+        quizCorrectCount++;
+        $("quizFeedback").style.color = "var(--success)";
+        $("quizFeedback").textContent = `✓ Correct! ${quizCurrent.fr} = ${quizCurrent.en}`;
+        if (btnEl) btnEl.classList.add("correct");
+      } else {
+        $("quizFeedback").style.color = "var(--danger)";
+        $("quizFeedback").textContent = `✗ Not quite. Correct answer: ${expected}`;
+        if (btnEl) btnEl.classList.add("wrong");
+      }
+      $("quizScore").textContent = `Score: ${quizCorrectCount} / ${quizTotalCount}`;
+    }
+
+    function buildAccentBar() {
+      const accents = ["é", "è", "ê", "à", "ç", "ô", "û", "î", "ï", "œ", "'"];
+      $("accentBar").innerHTML = "";
+      accents.forEach((ch) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "accent-btn";
+        b.textContent = ch;
+        b.onclick = () => {
+          const inp = $("quizInput");
+          const start = inp.selectionStart ?? inp.value.length;
+          const end = inp.selectionEnd ?? inp.value.length;
+          inp.value = inp.value.slice(0, start) + ch + inp.value.slice(end);
+          inp.focus();
+          inp.setSelectionRange(start + 1, start + 1);
+        };
+        $("accentBar").appendChild(b);
+      });
+    }
+
+    // Importer
+    function parseImportText(raw) {
+      const trimmed = raw.trim();
+      if (!trimmed) return [];
+      if (trimmed.startsWith("[")) {
+        const arr = JSON.parse(trimmed);
+        return arr.map((item) => ({
+          fr: String(item.fr || item.french || "").trim(),
+          en: String(item.en || item.english || "").trim(),
+          deck: String(item.deck || "Imported").trim(),
+          ipa: String(item.ipa || "").trim(),
+          exFr: String(item.exFr || item.example_fr || "").trim(),
+          exEn: String(item.exEn || item.example_en || "").trim()
+        })).filter((w) => w.fr && w.en);
+      }
+      return trimmed.split(/?
+/).map((line) => {
+        const sep = line.includes("	") ? "	" : ",";
+        const parts = line.split(sep).map((p) => p.trim().replace(/^"|"$/g, ""));
+        if (parts.length < 2) return null;
+        return {
+          fr: parts[0],
+          en: parts[1],
+          deck: parts[2] || "Imported",
+          ipa: parts[3] || "",
+          exFr: parts[4] || "",
+          exEn: parts[5] || ""
+        };
+      }).filter((w) => w && w.fr && w.en && w.fr.toLowerCase() !== "french");
+    }
+
+    // Events
+    $("flashcard").addEventListener("click", (e) => {
+      if (e.target.closest("#btnAudio")) return;
+      $("flashcard").classList.toggle("flipped");
+    });
+    $("btnAudio").addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (filtered.length) speakFrench(filtered[currentIndex].fr);
+    });
+    $("btnQuizAudio").addEventListener("click", () => {
+      if (quizCurrent) speakFrench(quizCurrent.fr);
+    });
+    $("btnNext").addEventListener("click", nextCard);
+    $("btnPrev").addEventListener("click", prevCard);
+    $("btnMastered").addEventListener("click", () => { setCardStatus("MASTERED"); nextCard(); });
+    $("btnLearning").addEventListener("click", () => { setCardStatus("LEARNING"); nextCard(); });
+    $("btnShuffle").addEventListener("click", shuffleFiltered);
+    $("deckFilter").addEventListener("change", applyFilters);
+    $("statusFilter").addEventListener("change", applyFilters);
+    $("btnResetProgress").addEventListener("click", () => {
+      if (confirm("Reset all Mastered / Still Learning progress?")) {
+        progress = {};
+        saveProgress();
+        applyFilters();
+      }
+    });
+
+    $("modeFlashcards").addEventListener("click", () => {
+      $("modeFlashcards").classList.add("active");
+      $("modeQuiz").classList.remove("active");
+      $("viewFlashcards").classList.remove("hidden");
+      $("viewQuiz").classList.add("hidden");
+    });
+    $("modeQuiz").addEventListener("click", () => {
+      $("modeQuiz").classList.add("active");
+      $("modeFlashcards").classList.remove("active");
+      $("viewQuiz").classList.remove("hidden");
+      $("viewFlashcards").classList.add("hidden");
+      loadQuizQuestion();
+    });
+    $("quizType").addEventListener("change", loadQuizQuestion);
+    $("quizDir").addEventListener("change", loadQuizQuestion);
+    $("btnQuizNext").addEventListener("click", loadQuizQuestion);
+    $("btnQuizSubmit").addEventListener("click", () => {
+      if (!quizCurrent) return;
+      const expected = $("quizDir").value === "fr-en" ? quizCurrent.en : quizCurrent.fr;
+      checkQuizAnswer($("quizInput").value, expected, null);
+    });
+    $("quizInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") $("btnQuizSubmit").click();
+    });
+
+    // Modal
+    $("btnOpenImport").addEventListener("click", () => $("importModal").classList.add("open"));
+    $("btnImportCancel").addEventListener("click", () => $("importModal").classList.remove("open"));
+    $("importFile").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { $("importText").value = reader.result; };
+      reader.readAsText(file);
+    });
+    $("btnImportMerge").addEventListener("click", () => {
+      try {
+        const added = parseImportText($("importText").value);
+        if (!added.length) {
+          alert("No valid rows found.");
+          return;
+        }
+        const existing = new Set(words.map((w) => w.fr.toLowerCase()));
+        let count = 0;
+        added.forEach((w) => {
+          if (!existing.has(w.fr.toLowerCase())) {
+            words.push(w);
+            existing.add(w.fr.toLowerCase());
+            count++;
+          }
+        });
+        saveWords();
+        populateDeckOptions();
+        applyFilters();
+        $("importModal").classList.remove("open");
+        $("importText").value = "";
+        alert(`Imported ${count} new word(s)!`);
+      } catch (err) {
+        alert("Could not parse import data: " + err.message);
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA" || $("viewFlashcards").classList.contains("hidden")) return;
+      if (e.code === "Space") { e.preventDefault(); $("flashcard").classList.toggle("flipped"); }
+      else if (e.key.toLowerCase() === "a") { if (filtered.length) speakFrench(filtered[currentIndex].fr); }
+      else if (e.key.toLowerCase() === "m") { setCardStatus("MASTERED"); nextCard(); }
+      else if (e.key.toLowerCase() === "l") { setCardStatus("LEARNING"); nextCard(); }
+      else if (e.key === "ArrowRight") nextCard();
+      else if (e.key === "ArrowLeft") prevCard();
+    });
+
+    // Init
+    buildAccentBar();
+    populateDeckOptions();
+    applyFilters();
+  </script>
+</body>
+</html>
