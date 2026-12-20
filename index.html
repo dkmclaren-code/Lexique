@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lexique 1000 — French Vocabulary Flashcards & Quiz</title>
+  <title>Lexique 1000 — French Vocabulary Flashcards &amp; Quiz</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -451,7 +451,6 @@
 
   <script>
     const DEFAULT_WORDS = [
-      // Core Essentials
       { fr: "bonjour", en: "hello / good morning", deck: "Core Essentials", ipa: "/bɔ̃.ʒuʁ/", exFr: "Bonjour, comment allez-vous ?", exEn: "Hello, how are you?" },
       { fr: "merci", en: "thank you", deck: "Core Essentials", ipa: "/mɛʁ.si/", exFr: "Merci beaucoup pour votre aide.", exEn: "Thank you very much for your help." },
       { fr: "oui", en: "yes", deck: "Core Essentials", ipa: "/wi/", exFr: "Oui, c'est exact.", exEn: "Yes, that's right." },
@@ -468,7 +467,6 @@
       { fr: "quoi", en: "what", deck: "Core Essentials", ipa: "/kwa/", exFr: "De quoi parles-tu ?", exEn: "What are you talking about?" },
       { fr: "combien", en: "how much / how many", deck: "Core Essentials", ipa: "/kɔ̃.bjɛ̃/", exFr: "Combien ça coûte ?", exEn: "How much does it cost?" },
 
-      // Verbs & Actions
       { fr: "être", en: "to be", deck: "Verbs & Actions", ipa: "/ɛtʁ/", exFr: "Je suis content d'être ici.", exEn: "I am happy to be here." },
       { fr: "avoir", en: "to have", deck: "Verbs & Actions", ipa: "/a.vwaʁ/", exFr: "Nous avons un chien.", exEn: "We have a dog." },
       { fr: "faire", en: "to do / to make", deck: "Verbs & Actions", ipa: "/fɛʁ/", exFr: "Qu'est-ce que tu fais ?", exEn: "What are you doing?" },
@@ -485,7 +483,6 @@
       { fr: "manger", en: "to eat", deck: "Verbs & Actions", ipa: "/mɑ̃.ʒe/", exFr: "Nous mangeons ensemble.", exEn: "We are eating together." },
       { fr: "boire", en: "to drink", deck: "Verbs & Actions", ipa: "/bwaʁ/", exFr: "Il boit de l'eau.", exEn: "He is drinking water." },
 
-      // Nouns & Daily Life
       { fr: "le temps", en: "time / weather", deck: "Nouns & Daily Life", ipa: "/lə tɑ̃/", exFr: "Je n'ai pas le temps.", exEn: "I don't have time." },
       { fr: "le jour", en: "day", deck: "Nouns & Daily Life", ipa: "/lə ʒuʁ/", exFr: "C'est un beau jour.", exEn: "It is a beautiful day." },
       { fr: "la maison", en: "house / home", deck: "Nouns & Daily Life", ipa: "/la mɛ.zɔ̃/", exFr: "La maison est calme.", exEn: "The house is quiet." },
@@ -497,7 +494,6 @@
       { fr: "l'ami", en: "friend", deck: "Nouns & Daily Life", ipa: "/la.mi/", exFr: "Mon ami arrive ce soir.", exEn: "My friend arrives tonight." },
       { fr: "la famille", en: "family", deck: "Nouns & Daily Life", ipa: "/la fa.mij/", exFr: "Ma famille est très unie.", exEn: "My family is very close." },
 
-      // Adjectives & Descriptors
       { fr: "grand", en: "big / tall", deck: "Adjectives & Descriptors", ipa: "/ɡʁɑ̃/", exFr: "Il a un grand jardin.", exEn: "He has a big garden." },
       { fr: "petit", en: "small / little", deck: "Adjectives & Descriptors", ipa: "/pə.ti/", exFr: "Un petit café, merci.", exEn: "A small coffee, thanks." },
       { fr: "bon", en: "good", deck: "Adjectives & Descriptors", ipa: "/bɔ̃/", exFr: "C'est une bonne idée.", exEn: "That's a good idea." },
@@ -507,7 +503,6 @@
       { fr: "difficile", en: "difficult / hard", deck: "Adjectives & Descriptors", ipa: "/di.fi.sil/", exFr: "C'est parfois difficile.", exEn: "It is sometimes difficult." },
       { fr: "rapide", en: "fast / quick", deck: "Adjectives & Descriptors", ipa: "/ʁa.pid/", exFr: "Le train est rapide.", exEn: "The train is fast." },
 
-      // Connectors & Phrases
       { fr: "mais", en: "but", deck: "Connectors & Phrases", ipa: "/mɛ/", exFr: "Je suis fatigué mais heureux.", exEn: "I am tired but happy." },
       { fr: "parce que", en: "because", deck: "Connectors & Phrases", ipa: "/paʁs kə/", exFr: "Je reste parce qu'il pleut.", exEn: "I'm staying because it's raining." },
       { fr: "donc", en: "so / therefore", deck: "Connectors & Phrases", ipa: "/dɔ̃k/", exFr: "Il fait froid, donc je prends un manteau.", exEn: "It's cold, so I'm taking a coat." },
@@ -647,7 +642,6 @@
       renderCard();
     }
 
-    // Quiz
     function normalize(str) {
       return (str || "").trim().toLowerCase().replace(/\s+/g, " ");
     }
@@ -736,7 +730,6 @@
       });
     }
 
-    // Importer
     function parseImportText(raw) {
       const trimmed = raw.trim();
       if (!trimmed) return [];
@@ -751,8 +744,8 @@
           exEn: String(item.exEn || item.example_en || "").trim()
         })).filter((w) => w.fr && w.en);
       }
-      return trimmed.split(/\r?\n/)).map((line) => {
-        const sep = line.includes("	") ? "	" : ",";
+      return trimmed.split(/\r?\n/).map((line) => {
+        const sep = line.includes("\t") ? "\t" : ",";
         const parts = line.split(sep).map((p) => p.trim().replace(/^"|"$/g, ""));
         if (parts.length < 2) return null;
         return {
@@ -766,7 +759,6 @@
       }).filter((w) => w && w.fr && w.en && w.fr.toLowerCase() !== "french");
     }
 
-    // Events
     $("flashcard").addEventListener("click", (e) => {
       if (e.target.closest("#btnAudio")) return;
       $("flashcard").classList.toggle("flipped");
@@ -818,7 +810,6 @@
       if (e.key === "Enter") $("btnQuizSubmit").click();
     });
 
-    // Modal
     $("btnOpenImport").addEventListener("click", () => $("importModal").classList.add("open"));
     $("btnImportCancel").addEventListener("click", () => $("importModal").classList.remove("open"));
     $("importFile").addEventListener("change", (e) => {
@@ -865,7 +856,6 @@
       else if (e.key === "ArrowLeft") prevCard();
     });
 
-    // Init
     buildAccentBar();
     populateDeckOptions();
     applyFilters();
