@@ -338,6 +338,11 @@
         <div class="stat-label">Completion</div>
         <div class="stat-value" id="statPct">0%</div>
       </div>
+      <div class="stat-card">
+        <div class="stat-label">Streak</div>
+        <div class="stat-value" id="statStreak" style="color: #93c5fd;">0 days</div>
+        <div class="stat-label" id="statBestStreak" style="margin-top:4px; font-size:0.7rem;">Best: 0</div>
+      </div>
     </section>
 
     <section class="controls-row">
@@ -515,9 +520,15 @@
 
     const STORAGE_WORDS_KEY = "lexique1000_words_v1";
     const STORAGE_PROGRESS_KEY = "lexique1000_progress_v1";
+    const STORAGE_STREAK_KEY = "lexique1000_streak_v1";
 
     let words = JSON.parse(localStorage.getItem(STORAGE_WORDS_KEY) || "null") || DEFAULT_WORDS.slice();
     let progress = JSON.parse(localStorage.getItem(STORAGE_PROGRESS_KEY) || "{}");
+    let streakData = JSON.parse(localStorage.getItem(STORAGE_STREAK_KEY) || "null") || {
+      current: 0,
+      best: 0,
+      lastDate: null
+    };
     let filtered = [];
     let currentIndex = 0;
 
@@ -534,6 +545,41 @@
 
     function saveProgress() {
       localStorage.setItem(STORAGE_PROGRESS_KEY, JSON.stringify(progress));
+    }
+
+    function saveStreak() {
+      localStorage.setItem(STORAGE_STREAK_KEY, JSON.stringify(streakData));
+    }
+
+    function todayKey() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function dayDiffFromToday(dateKey) {
+      if (!dateKey) return Infinity;
+      const [y, m, d] = dateKey.split("-").map(Number);
+      const prev = new Date(y, m - 1, d);
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      return Math.round((today - prev) / 86400000);
+    }
+
+    function recordStudyActivity() {
+      const today = todayKey();
+      if (streakData.lastDate === today) return;
+
+      const diff = dayDiffFromToday(streakData.lastDate);
+      streakData.current = diff === 1 ? streakData.current + 1 : 1;
+      streakData.lastDate = today;
+      if (streakData.current > streakData.best) {
+        streakData.best = streakData.current;
+      }
+      saveStreak();
+      renderStats();
     }
 
     function getStatus(word) {
@@ -571,6 +617,11 @@
       $("statMastered").textContent = mastered;
       $("statLearning").textContent = learning;
       $("statPct").textContent = `${pct}%`;
+
+      const stale = streakData.lastDate && dayDiffFromToday(streakData.lastDate) > 1;
+      const activeStreak = stale ? 0 : streakData.current;
+      $("statStreak").textContent = `${activeStreak} ${activeStreak === 1 ? "day" : "days"}`;
+      $("statBestStreak").textContent = `Best: ${streakData.best}`;
     }
 
     function renderCard() {
@@ -617,6 +668,7 @@
       const w = filtered[currentIndex];
       progress[w.fr] = status;
       saveProgress();
+      recordStudyActivity();
       renderStats();
       renderCard();
     }
@@ -695,6 +747,7 @@
       if (quizAnswered) return;
       quizAnswered = true;
       quizTotalCount++;
+      recordStudyActivity();
       const ok = normalize(given) === normalize(expected) ||
         normalize(expected).split("/").map((s) => s.trim()).includes(normalize(given));
       if (ok) {
