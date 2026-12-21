@@ -1,0 +1,3994 @@
+[
+  {
+    "fr": "bonjour",
+    "en": "hello / good morning",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ̃.ʒuʁ/",
+    "exFr": "Bonjour comment allez-vous ?",
+    "exEn": "Hello how are you?"
+  },
+  {
+    "fr": "bonsoir",
+    "en": "good evening",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ̃.swaʁ/",
+    "exFr": "Bonsoir à tous.",
+    "exEn": "Good evening everyone."
+  },
+  {
+    "fr": "bonne nuit",
+    "en": "good night",
+    "deck": "Core Essentials",
+    "ipa": "/bɔn nɥi/",
+    "exFr": "Bonne nuit fais de beaux rêves.",
+    "exEn": "Good night sweet dreams."
+  },
+  {
+    "fr": "salut",
+    "en": "hi / bye",
+    "deck": "Core Essentials",
+    "ipa": "/sa.ly/",
+    "exFr": "Salut ça va ?",
+    "exEn": "Hi how is it going?"
+  },
+  {
+    "fr": "au revoir",
+    "en": "goodbye",
+    "deck": "Core Essentials",
+    "ipa": "/o ʁə.vwaʁ/",
+    "exFr": "Au revoir à demain.",
+    "exEn": "Goodbye see you tomorrow."
+  },
+  {
+    "fr": "à bientôt",
+    "en": "see you soon",
+    "deck": "Core Essentials",
+    "ipa": "/a bjɛ̃.to/",
+    "exFr": "À bientôt mon ami.",
+    "exEn": "See you soon my friend."
+  },
+  {
+    "fr": "à demain",
+    "en": "see you tomorrow",
+    "deck": "Core Essentials",
+    "ipa": "/a də.mɛ̃/",
+    "exFr": "On se voit à demain.",
+    "exEn": "See you tomorrow."
+  },
+  {
+    "fr": "à plus tard",
+    "en": "see you later",
+    "deck": "Core Essentials",
+    "ipa": "/a ply taʁ/",
+    "exFr": "Je pars maintenant à plus tard.",
+    "exEn": "I am leaving now see you later."
+  },
+  {
+    "fr": "merci",
+    "en": "thank you",
+    "deck": "Core Essentials",
+    "ipa": "/mɛʁ.si/",
+    "exFr": "Merci pour ton aide.",
+    "exEn": "Thank you for your help."
+  },
+  {
+    "fr": "merci beaucoup",
+    "en": "thank you very much",
+    "deck": "Core Essentials",
+    "ipa": "/mɛʁ.si bo.ku/",
+    "exFr": "Merci beaucoup pour ce cadeau.",
+    "exEn": "Thank you very much for this gift."
+  },
+  {
+    "fr": "de rien",
+    "en": "you are welcome",
+    "deck": "Core Essentials",
+    "ipa": "/də ʁjɛ̃/",
+    "exFr": "De rien c'est un plaisir.",
+    "exEn": "You are welcome it is a pleasure."
+  },
+  {
+    "fr": "je vous en prie",
+    "en": "you are welcome (formal)",
+    "deck": "Core Essentials",
+    "ipa": "/ʒə vu zɑ̃ pʁi/",
+    "exFr": "Je vous en prie entrez.",
+    "exEn": "Please go ahead come in."
+  },
+  {
+    "fr": "s'il vous plaît",
+    "en": "please (formal)",
+    "deck": "Core Essentials",
+    "ipa": "/sil vu plɛ/",
+    "exFr": "Un café s'il vous plaît.",
+    "exEn": "A coffee please."
+  },
+  {
+    "fr": "s'il te plaît",
+    "en": "please (informal)",
+    "deck": "Core Essentials",
+    "ipa": "/sil tə plɛ/",
+    "exFr": "Passe-moi le sel s'il te plaît.",
+    "exEn": "Pass me the salt please."
+  },
+  {
+    "fr": "excusez-moi",
+    "en": "excuse me (formal)",
+    "deck": "Core Essentials",
+    "ipa": "/ɛk.sky.ze mwa/",
+    "exFr": "Excusez-moi où est la gare ?",
+    "exEn": "Excuse me where is the station?"
+  },
+  {
+    "fr": "excuse-moi",
+    "en": "excuse me (informal)",
+    "deck": "Core Essentials",
+    "ipa": "/ɛk.skyz mwa/",
+    "exFr": "Excuse-moi pour le retard.",
+    "exEn": "Excuse me for being late."
+  },
+  {
+    "fr": "pardon",
+    "en": "sorry / pardon",
+    "deck": "Core Essentials",
+    "ipa": "/paʁ.dɔ̃/",
+    "exFr": "Pardon je n'ai pas entendu.",
+    "exEn": "Pardon I did not hear."
+  },
+  {
+    "fr": "désolé",
+    "en": "sorry",
+    "deck": "Core Essentials",
+    "ipa": "/de.zɔ.le/",
+    "exFr": "Je suis vraiment désolé.",
+    "exEn": "I am really sorry."
+  },
+  {
+    "fr": "oui",
+    "en": "yes",
+    "deck": "Core Essentials",
+    "ipa": "/wi/",
+    "exFr": "Oui je suis d'accord.",
+    "exEn": "Yes I agree."
+  },
+  {
+    "fr": "non",
+    "en": "no",
+    "deck": "Core Essentials",
+    "ipa": "/nɔ̃/",
+    "exFr": "Non merci.",
+    "exEn": "No thank you."
+  },
+  {
+    "fr": "peut-être",
+    "en": "maybe / perhaps",
+    "deck": "Core Essentials",
+    "ipa": "/pø.tɛtʁ/",
+    "exFr": "Il viendra peut-être demain.",
+    "exEn": "Maybe he will come tomorrow."
+  },
+  {
+    "fr": "bien sûr",
+    "en": "of course",
+    "deck": "Core Essentials",
+    "ipa": "/bjɛ̃ syʁ/",
+    "exFr": "Bien sûr je peux t'aider.",
+    "exEn": "Of course I can help you."
+  },
+  {
+    "fr": "d'accord",
+    "en": "okay / agreed",
+    "deck": "Core Essentials",
+    "ipa": "/da.kɔʁ/",
+    "exFr": "D'accord on fait comme ça.",
+    "exEn": "Okay let us do it like that."
+  },
+  {
+    "fr": "pas de problème",
+    "en": "no problem",
+    "deck": "Core Essentials",
+    "ipa": "/pa də pʁɔ.blɛm/",
+    "exFr": "Pas de problème ne t'inquiète pas.",
+    "exEn": "No problem do not worry."
+  },
+  {
+    "fr": "comment ça va",
+    "en": "how are you",
+    "deck": "Core Essentials",
+    "ipa": "/kɔ.mɑ̃ sa va/",
+    "exFr": "Salut comment ça va ?",
+    "exEn": "Hi how are you?"
+  },
+  {
+    "fr": "ça va bien",
+    "en": "I am doing well",
+    "deck": "Core Essentials",
+    "ipa": "/sa va bjɛ̃/",
+    "exFr": "Ça va bien merci.",
+    "exEn": "I am doing well thank you."
+  },
+  {
+    "fr": "pas mal",
+    "en": "not bad",
+    "deck": "Core Essentials",
+    "ipa": "/pa mal/",
+    "exFr": "Ça va pas mal du tout.",
+    "exEn": "Not bad at all."
+  },
+  {
+    "fr": "comme ci comme ça",
+    "en": "so-so",
+    "deck": "Core Essentials",
+    "ipa": "/kɔm si kɔm sa/",
+    "exFr": "Aujourd'hui ça va comme ci comme ça.",
+    "exEn": "Today things are so-so."
+  },
+  {
+    "fr": "enchanté",
+    "en": "nice to meet you",
+    "deck": "Core Essentials",
+    "ipa": "/ɑ̃.ʃɑ̃.te/",
+    "exFr": "Enchanté de faire votre connaissance.",
+    "exEn": "Nice to meet you."
+  },
+  {
+    "fr": "bienvenue",
+    "en": "welcome",
+    "deck": "Core Essentials",
+    "ipa": "/bjɛ̃.və.ny/",
+    "exFr": "Bienvenue chez nous.",
+    "exEn": "Welcome to our home."
+  },
+  {
+    "fr": "bon appétit",
+    "en": "enjoy your meal",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ.n‿a.pe.ti/",
+    "exFr": "Bon appétit tout le monde.",
+    "exEn": "Enjoy your meal everyone."
+  },
+  {
+    "fr": "santé",
+    "en": "cheers / health",
+    "deck": "Core Essentials",
+    "ipa": "/sɑ̃.te/",
+    "exFr": "À votre santé !",
+    "exEn": "Cheers!"
+  },
+  {
+    "fr": "bon voyage",
+    "en": "have a good trip",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ̃ vwa.jaʒ/",
+    "exFr": "Bon voyage et amuse-toi bien.",
+    "exEn": "Have a good trip and enjoy yourself."
+  },
+  {
+    "fr": "bonne journée",
+    "en": "have a good day",
+    "deck": "Core Essentials",
+    "ipa": "/bɔn ʒuʁ.ne/",
+    "exFr": "Passez une bonne journée.",
+    "exEn": "Have a good day."
+  },
+  {
+    "fr": "bonne soirée",
+    "en": "have a good evening",
+    "deck": "Core Essentials",
+    "ipa": "/bɔn swa.ʁe/",
+    "exFr": "Merci bonne soirée.",
+    "exEn": "Thanks have a good evening."
+  },
+  {
+    "fr": "bon courage",
+    "en": "good luck / stay strong",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ̃ ku.ʁaʒ/",
+    "exFr": "Bon courage pour ton examen.",
+    "exEn": "Good luck with your exam."
+  },
+  {
+    "fr": "félicitations",
+    "en": "congratulations",
+    "deck": "Core Essentials",
+    "ipa": "/fe.li.si.ta.sjɔ̃/",
+    "exFr": "Félicitations pour ta réussite.",
+    "exEn": "Congratulations on your success."
+  },
+  {
+    "fr": "bravo",
+    "en": "well done",
+    "deck": "Core Essentials",
+    "ipa": "/bʁa.vo/",
+    "exFr": "Bravo c'est un beau travail.",
+    "exEn": "Well done that is great work."
+  },
+  {
+    "fr": "je ne sais pas",
+    "en": "I do not know",
+    "deck": "Core Essentials",
+    "ipa": "/ʒə nə sɛ pa/",
+    "exFr": "Désolé je ne sais pas.",
+    "exEn": "Sorry I do not know."
+  },
+  {
+    "fr": "je ne comprends pas",
+    "en": "I do not understand",
+    "deck": "Core Essentials",
+    "ipa": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
+    "exFr": "Je ne comprends pas ce mot.",
+    "exEn": "I do not understand this word."
+  },
+  {
+    "fr": "pouvez-vous répéter",
+    "en": "can you repeat",
+    "deck": "Core Essentials",
+    "ipa": "/pu.ve vu ʁe.pe.te/",
+    "exFr": "Pouvez-vous répéter plus lentement ?",
+    "exEn": "Can you repeat more slowly?"
+  },
+  {
+    "fr": "plus lentement",
+    "en": "more slowly",
+    "deck": "Core Essentials",
+    "ipa": "/ply lɑ̃t.mɑ̃/",
+    "exFr": "Parlez plus lentement s'il vous plaît.",
+    "exEn": "Speak more slowly please."
+  },
+  {
+    "fr": "comment dit-on",
+    "en": "how do you say",
+    "deck": "Core Essentials",
+    "ipa": "/kɔ.mɑ̃ di tɔ̃/",
+    "exFr": "Comment dit-on ça en français ?",
+    "exEn": "How do you say that in French?"
+  },
+  {
+    "fr": "que veut dire",
+    "en": "what does ... mean",
+    "deck": "Core Essentials",
+    "ipa": "/kə vø diʁ/",
+    "exFr": "Que veut dire ce mot ?",
+    "exEn": "What does this word mean?"
+  },
+  {
+    "fr": "c'est quoi",
+    "en": "what is it",
+    "deck": "Core Essentials",
+    "ipa": "/sɛ kwa/",
+    "exFr": "C'est quoi ce bruit ?",
+    "exEn": "What is that noise?"
+  },
+  {
+    "fr": "il y a",
+    "en": "there is / there are",
+    "deck": "Core Essentials",
+    "ipa": "/il j‿a/",
+    "exFr": "Il y a un problème.",
+    "exEn": "There is a problem."
+  },
+  {
+    "fr": "c'est",
+    "en": "it is / this is",
+    "deck": "Core Essentials",
+    "ipa": "/sɛ/",
+    "exFr": "C'est très intéressant.",
+    "exEn": "It is very interesting."
+  },
+  {
+    "fr": "voici",
+    "en": "here is",
+    "deck": "Core Essentials",
+    "ipa": "/vwa.si/",
+    "exFr": "Voici ton livre.",
+    "exEn": "Here is your book."
+  },
+  {
+    "fr": "voilà",
+    "en": "there is / there you go",
+    "deck": "Core Essentials",
+    "ipa": "/vwa.la/",
+    "exFr": "Voilà ton café.",
+    "exEn": "There is your coffee."
+  },
+  {
+    "fr": "au secours",
+    "en": "help",
+    "deck": "Core Essentials",
+    "ipa": "/o sə.kuʁ/",
+    "exFr": "Au secours appelez un médecin.",
+    "exEn": "Help call a doctor."
+  },
+  {
+    "fr": "j'ai faim",
+    "en": "I am hungry",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe fɛ̃/",
+    "exFr": "J'ai faim on mange ?",
+    "exEn": "I am hungry shall we eat?"
+  },
+  {
+    "fr": "j'ai soif",
+    "en": "I am thirsty",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe swaf/",
+    "exFr": "J'ai soif je voudrais de l'eau.",
+    "exEn": "I am thirsty I would like water."
+  },
+  {
+    "fr": "j'ai froid",
+    "en": "I am cold",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe fʁwa/",
+    "exFr": "J'ai froid ferme la fenêtre.",
+    "exEn": "I am cold close the window."
+  },
+  {
+    "fr": "j'ai chaud",
+    "en": "I am hot",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe ʃo/",
+    "exFr": "J'ai chaud aujourd'hui.",
+    "exEn": "I am hot today."
+  },
+  {
+    "fr": "j'ai sommeil",
+    "en": "I am sleepy",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe sɔ.mɛj/",
+    "exFr": "J'ai sommeil je vais me coucher.",
+    "exEn": "I am sleepy I am going to bed."
+  },
+  {
+    "fr": "j'ai peur",
+    "en": "I am scared",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe pœʁ/",
+    "exFr": "N'aie pas peur tout va bien.",
+    "exEn": "Do not be scared everything is fine."
+  },
+  {
+    "fr": "j'ai raison",
+    "en": "I am right",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe ʁɛ.zɔ̃/",
+    "exFr": "Je crois que tu as raison.",
+    "exEn": "I think you are right."
+  },
+  {
+    "fr": "j'ai tort",
+    "en": "I am wrong",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe tɔʁ/",
+    "exFr": "J'admets que j'ai tort.",
+    "exEn": "I admit I am wrong."
+  },
+  {
+    "fr": "j'ai besoin de",
+    "en": "I need",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe bə.zwɛ̃ də/",
+    "exFr": "J'ai besoin d'un stylo.",
+    "exEn": "I need a pen."
+  },
+  {
+    "fr": "j'ai envie de",
+    "en": "I feel like / want",
+    "deck": "Core Essentials",
+    "ipa": "/ʒe ɑ̃.vi də/",
+    "exFr": "J'ai envie de dormir.",
+    "exEn": "I feel like sleeping."
+  },
+  {
+    "fr": "allons-y",
+    "en": "let's go",
+    "deck": "Core Essentials",
+    "ipa": "/a.lɔ̃.z‿i/",
+    "exFr": "Allons-y nous sommes prêts.",
+    "exEn": "Let's go we are ready."
+  },
+  {
+    "fr": "ça marche",
+    "en": "sounds good / works",
+    "deck": "Core Essentials",
+    "ipa": "/sa maʁʃ/",
+    "exFr": "Ça marche on se retrouve là.",
+    "exEn": "Sounds good we will meet there."
+  },
+  {
+    "fr": "c'est vrai",
+    "en": "that is true",
+    "deck": "Core Essentials",
+    "ipa": "/sɛ vʁɛ/",
+    "exFr": "C'est vrai tu as raison.",
+    "exEn": "That is true you are right."
+  },
+  {
+    "fr": "c'est faux",
+    "en": "that is false",
+    "deck": "Core Essentials",
+    "ipa": "/sɛ fo/",
+    "exFr": "Non c'est faux.",
+    "exEn": "No that is false."
+  },
+  {
+    "fr": "tout à fait",
+    "en": "exactly / absolutely",
+    "deck": "Core Essentials",
+    "ipa": "/tu.t‿a fɛ/",
+    "exFr": "Tout à fait d'accord.",
+    "exEn": "Absolutely agreed."
+  },
+  {
+    "fr": "en fait",
+    "en": "actually / in fact",
+    "deck": "Core Essentials",
+    "ipa": "/ɑ̃ fɛt/",
+    "exFr": "En fait je préfère le thé.",
+    "exEn": "Actually I prefer tea."
+  },
+  {
+    "fr": "quand même",
+    "en": "even so / anyway",
+    "deck": "Core Essentials",
+    "ipa": "/kɑ̃ mɛm/",
+    "exFr": "Merci quand même.",
+    "exEn": "Thanks anyway."
+  },
+  {
+    "fr": "à propos",
+    "en": "by the way",
+    "deck": "Core Essentials",
+    "ipa": "/a pʁɔ.po/",
+    "exFr": "À propos tu as appelé Paul ?",
+    "exEn": "By the way did you call Paul?"
+  },
+  {
+    "fr": "n'importe quoi",
+    "en": "nonsense / anything",
+    "deck": "Core Essentials",
+    "ipa": "/nɛ̃.pɔʁt kwa/",
+    "exFr": "Tu dis n'importe quoi.",
+    "exEn": "You are talking nonsense."
+  },
+  {
+    "fr": "ça dépend",
+    "en": "it depends",
+    "deck": "Core Essentials",
+    "ipa": "/sa de.pɑ̃/",
+    "exFr": "Ça dépend du temps.",
+    "exEn": "It depends on the weather."
+  },
+  {
+    "fr": "tant pis",
+    "en": "too bad / never mind",
+    "deck": "Core Essentials",
+    "ipa": "/tɑ̃ pi/",
+    "exFr": "Tant pis on essaiera demain.",
+    "exEn": "Too bad we will try tomorrow."
+  },
+  {
+    "fr": "tant mieux",
+    "en": "so much the better",
+    "deck": "Core Essentials",
+    "ipa": "/tɑ̃ mjø/",
+    "exFr": "Tant mieux pour toi.",
+    "exEn": "Good for you."
+  },
+  {
+    "fr": "bon anniversaire",
+    "en": "happy birthday",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ.n‿a.ni.vɛʁ.sɛʁ/",
+    "exFr": "Bon anniversaire !",
+    "exEn": "Happy birthday!"
+  },
+  {
+    "fr": "joyeux Noël",
+    "en": "merry Christmas",
+    "deck": "Core Essentials",
+    "ipa": "/ʒwa.jø nɔ.ɛl/",
+    "exFr": "Joyeux Noël à tous.",
+    "exEn": "Merry Christmas to all."
+  },
+  {
+    "fr": "bonne année",
+    "en": "happy new year",
+    "deck": "Core Essentials",
+    "ipa": "/bɔ.n‿a.ne/",
+    "exFr": "Bonne année et bonne santé.",
+    "exEn": "Happy new year and good health."
+  },
+  {
+    "fr": "à vos souhaits",
+    "en": "bless you",
+    "deck": "Core Essentials",
+    "ipa": "/a vo swɛ/",
+    "exFr": "À vos souhaits !",
+    "exEn": "Bless you!"
+  },
+  {
+    "fr": "l'addition",
+    "en": "the bill / check",
+    "deck": "Core Essentials",
+    "ipa": "/la.di.sjɔ̃/",
+    "exFr": "L'addition s'il vous plaît.",
+    "exEn": "The bill please."
+  },
+  {
+    "fr": "parlez-vous anglais",
+    "en": "do you speak English",
+    "deck": "Core Essentials",
+    "ipa": "/paʁ.le vu ɑ̃.ɡlɛ/",
+    "exFr": "Excusez-moi parlez-vous anglais ?",
+    "exEn": "Excuse me do you speak English?"
+  },
+  {
+    "fr": "je suis perdu",
+    "en": "I am lost",
+    "deck": "Core Essentials",
+    "ipa": "/ʒə sɥi pɛʁ.dy/",
+    "exFr": "Aidez-moi je suis perdu.",
+    "exEn": "Help me I am lost."
+  },
+  {
+    "fr": "où sont les toilettes",
+    "en": "where is the restroom",
+    "deck": "Core Essentials",
+    "ipa": "/u sɔ̃ le twa.lɛt/",
+    "exFr": "Pardon où sont les toilettes ?",
+    "exEn": "Excuse me where is the restroom?"
+  },
+  {
+    "fr": "combien ça coûte",
+    "en": "how much does it cost",
+    "deck": "Core Essentials",
+    "ipa": "/kɔ̃.bjɛ̃ sa kut/",
+    "exFr": "Combien ça coûte ce pull ?",
+    "exEn": "How much does this sweater cost?"
+  },
+  {
+    "fr": "un moment",
+    "en": "one moment",
+    "deck": "Core Essentials",
+    "ipa": "/œ̃ mɔ.mɑ̃/",
+    "exFr": "Un moment s'il vous plaît.",
+    "exEn": "One moment please."
+  },
+  {
+    "fr": "pas encore",
+    "en": "not yet",
+    "deck": "Core Essentials",
+    "ipa": "/pa.z‿ɑ̃.kɔʁ/",
+    "exFr": "Tu es prêt ? Pas encore.",
+    "exEn": "Are you ready? Not yet."
+  },
+  {
+    "fr": "déjà",
+    "en": "already",
+    "deck": "Core Essentials",
+    "ipa": "/de.ʒa/",
+    "exFr": "Il est déjà parti.",
+    "exEn": "He has already left."
+  },
+  {
+    "fr": "presque",
+    "en": "almost",
+    "deck": "Core Essentials",
+    "ipa": "/pʁɛsk/",
+    "exFr": "C'est presque fini.",
+    "exEn": "It is almost finished."
+  },
+  {
+    "fr": "peut-être pas",
+    "en": "maybe not",
+    "deck": "Core Essentials",
+    "ipa": "/pø.tɛtʁ pa/",
+    "exFr": "Peut-être pas aujourd'hui.",
+    "exEn": "Maybe not today."
+  },
+  {
+    "fr": "au contraire",
+    "en": "on the contrary",
+    "deck": "Core Essentials",
+    "ipa": "/o kɔ̃.tʁɛʁ/",
+    "exFr": "Au contraire j'adore ça.",
+    "exEn": "On the contrary I love that."
+  },
+  {
+    "fr": "par exemple",
+    "en": "for example",
+    "deck": "Core Essentials",
+    "ipa": "/paʁ ɛɡ.zɑ̃pl/",
+    "exFr": "Par exemple la pomme.",
+    "exEn": "For example the apple."
+  },
+  {
+    "fr": "enfin",
+    "en": "finally / anyway",
+    "deck": "Core Essentials",
+    "ipa": "/ɑ̃.fɛ̃/",
+    "exFr": "Enfin nous sommes arrivés.",
+    "exEn": "Finally we arrived."
+  },
+  {
+    "fr": "bref",
+    "en": "in short / anyway",
+    "deck": "Core Essentials",
+    "ipa": "/bʁɛf/",
+    "exFr": "Bref c'était une bonne journée.",
+    "exEn": "In short it was a good day."
+  },
+  {
+    "fr": "alors",
+    "en": "so / then",
+    "deck": "Core Essentials",
+    "ipa": "/a.lɔʁ/",
+    "exFr": "Alors on commence ?",
+    "exEn": "So shall we start?"
+  },
+  {
+    "fr": "comment",
+    "en": "how",
+    "deck": "Core Essentials",
+    "ipa": "/kɔ.mɑ̃/",
+    "exFr": "Comment tu fais ça ?",
+    "exEn": "How do you do that?"
+  },
+  {
+    "fr": "pourquoi",
+    "en": "why",
+    "deck": "Core Essentials",
+    "ipa": "/puʁ.kwa/",
+    "exFr": "Pourquoi pas ?",
+    "exEn": "Why not?"
+  },
+  {
+    "fr": "quand",
+    "en": "when",
+    "deck": "Core Essentials",
+    "ipa": "/kɑ̃/",
+    "exFr": "Quand pars-tu ?",
+    "exEn": "When are you leaving?"
+  },
+  {
+    "fr": "où",
+    "en": "where",
+    "deck": "Core Essentials",
+    "ipa": "/u/",
+    "exFr": "Où est mon sac ?",
+    "exEn": "Where is my bag?"
+  },
+  {
+    "fr": "qui",
+    "en": "who",
+    "deck": "Core Essentials",
+    "ipa": "/ki/",
+    "exFr": "Qui a téléphoné ?",
+    "exEn": "Who called?"
+  },
+  {
+    "fr": "quoi",
+    "en": "what",
+    "deck": "Core Essentials",
+    "ipa": "/kwa/",
+    "exFr": "Quoi de neuf ?",
+    "exEn": "What is new?"
+  },
+  {
+    "fr": "combien",
+    "en": "how much / many",
+    "deck": "Core Essentials",
+    "ipa": "/kɔ̃.bjɛ̃/",
+    "exFr": "Combien de temps ?",
+    "exEn": "How much time?"
+  },
+  {
+    "fr": "lequel",
+    "en": "which one",
+    "deck": "Core Essentials",
+    "ipa": "/lə.kɛl/",
+    "exFr": "Lequel préfères-tu ?",
+    "exEn": "Which one do you prefer?"
+  },
+  {
+    "fr": "être",
+    "en": "to be",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛtʁ/",
+    "exFr": "Je suis content d'être ici.",
+    "exEn": "I am happy to be here."
+  },
+  {
+    "fr": "avoir",
+    "en": "to have",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.vwaʁ/",
+    "exFr": "Nous avons un chien.",
+    "exEn": "We have a dog."
+  },
+  {
+    "fr": "faire",
+    "en": "to do / to make",
+    "deck": "Verbs & Actions",
+    "ipa": "/fɛʁ/",
+    "exFr": "Qu'est-ce que tu fais ?",
+    "exEn": "What are you doing?"
+  },
+  {
+    "fr": "aller",
+    "en": "to go",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.le/",
+    "exFr": "Je vais au marché.",
+    "exEn": "I am going to the market."
+  },
+  {
+    "fr": "dire",
+    "en": "to say / to tell",
+    "deck": "Verbs & Actions",
+    "ipa": "/diʁ/",
+    "exFr": "Il dit la vérité.",
+    "exEn": "He is telling the truth."
+  },
+  {
+    "fr": "pouvoir",
+    "en": "to be able to / can",
+    "deck": "Verbs & Actions",
+    "ipa": "/pu.vwaʁ/",
+    "exFr": "Peux-tu m'aider ?",
+    "exEn": "Can you help me?"
+  },
+  {
+    "fr": "vouloir",
+    "en": "to want",
+    "deck": "Verbs & Actions",
+    "ipa": "/vu.lwaʁ/",
+    "exFr": "Je veux apprendre le français.",
+    "exEn": "I want to learn French."
+  },
+  {
+    "fr": "savoir",
+    "en": "to know (a fact)",
+    "deck": "Verbs & Actions",
+    "ipa": "/sa.vwaʁ/",
+    "exFr": "Je ne sais pas.",
+    "exEn": "I do not know."
+  },
+  {
+    "fr": "connaître",
+    "en": "to know (a person or place)",
+    "deck": "Verbs & Actions",
+    "ipa": "/kɔ.nɛtʁ/",
+    "exFr": "Je connais bien cette ville.",
+    "exEn": "I know this city well."
+  },
+  {
+    "fr": "voir",
+    "en": "to see",
+    "deck": "Verbs & Actions",
+    "ipa": "/vwaʁ/",
+    "exFr": "Je vois la mer.",
+    "exEn": "I see the sea."
+  },
+  {
+    "fr": "regarder",
+    "en": "to watch / to look at",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁə.ɡaʁ.de/",
+    "exFr": "Nous regardons un film.",
+    "exEn": "We are watching a movie."
+  },
+  {
+    "fr": "écouter",
+    "en": "to listen to",
+    "deck": "Verbs & Actions",
+    "ipa": "/e.ku.te/",
+    "exFr": "J'écoute de la musique.",
+    "exEn": "I am listening to music."
+  },
+  {
+    "fr": "entendre",
+    "en": "to hear",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɑ̃.tɑ̃dʁ/",
+    "exFr": "Tu entends ce bruit ?",
+    "exEn": "Do you hear that noise?"
+  },
+  {
+    "fr": "venir",
+    "en": "to come",
+    "deck": "Verbs & Actions",
+    "ipa": "/və.niʁ/",
+    "exFr": "Elle vient demain.",
+    "exEn": "She is coming tomorrow."
+  },
+  {
+    "fr": "arriver",
+    "en": "to arrive",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.ʁi.ve/",
+    "exFr": "Le train arrive à midi.",
+    "exEn": "The train arrives at noon."
+  },
+  {
+    "fr": "partir",
+    "en": "to leave / to depart",
+    "deck": "Verbs & Actions",
+    "ipa": "/paʁ.tiʁ/",
+    "exFr": "Nous partons en vacances.",
+    "exEn": "We are leaving on vacation."
+  },
+  {
+    "fr": "sortir",
+    "en": "to go out",
+    "deck": "Verbs & Actions",
+    "ipa": "/sɔʁ.tiʁ/",
+    "exFr": "On sort ce soir ?",
+    "exEn": "Are we going out tonight?"
+  },
+  {
+    "fr": "entrer",
+    "en": "to enter / to come in",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɑ̃.tʁe/",
+    "exFr": "Entrez s'il vous plaît.",
+    "exEn": "Come in please."
+  },
+  {
+    "fr": "rester",
+    "en": "to stay / to remain",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁɛs.te/",
+    "exFr": "Je reste à la maison.",
+    "exEn": "I am staying at home."
+  },
+  {
+    "fr": "revenir",
+    "en": "to come back / to return",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁə.və.niʁ/",
+    "exFr": "Il revient lundi.",
+    "exEn": "He is coming back on Monday."
+  },
+  {
+    "fr": "retourner",
+    "en": "to return / to go back",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁə.tuʁ.ne/",
+    "exFr": "Je retourne au bureau.",
+    "exEn": "I am going back to the office."
+  },
+  {
+    "fr": "devenir",
+    "en": "to become",
+    "deck": "Verbs & Actions",
+    "ipa": "/də.və.niʁ/",
+    "exFr": "Il veut devenir médecin.",
+    "exEn": "He wants to become a doctor."
+  },
+  {
+    "fr": "prendre",
+    "en": "to take",
+    "deck": "Verbs & Actions",
+    "ipa": "/pʁɑ̃dʁ/",
+    "exFr": "Je prends le bus.",
+    "exEn": "I take the bus."
+  },
+  {
+    "fr": "donner",
+    "en": "to give",
+    "deck": "Verbs & Actions",
+    "ipa": "/dɔ.ne/",
+    "exFr": "Donne-moi ton numéro.",
+    "exEn": "Give me your number."
+  },
+  {
+    "fr": "mettre",
+    "en": "to put / to place",
+    "deck": "Verbs & Actions",
+    "ipa": "/mɛtʁ/",
+    "exFr": "Mets ton manteau.",
+    "exEn": "Put on your coat."
+  },
+  {
+    "fr": "porter",
+    "en": "to wear / to carry",
+    "deck": "Verbs & Actions",
+    "ipa": "/pɔʁ.te/",
+    "exFr": "Elle porte une robe bleue.",
+    "exEn": "She is wearing a blue dress."
+  },
+  {
+    "fr": "tenir",
+    "en": "to hold / to keep",
+    "deck": "Verbs & Actions",
+    "ipa": "/tə.niʁ/",
+    "exFr": "Tiens mon sac une seconde.",
+    "exEn": "Hold my bag for a second."
+  },
+  {
+    "fr": "trouver",
+    "en": "to find",
+    "deck": "Verbs & Actions",
+    "ipa": "/tʁu.ve/",
+    "exFr": "J'ai trouvé mes clés.",
+    "exEn": "I found my keys."
+  },
+  {
+    "fr": "chercher",
+    "en": "to look for / to search",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʃɛʁ.ʃe/",
+    "exFr": "Je cherche mon téléphone.",
+    "exEn": "I am looking for my phone."
+  },
+  {
+    "fr": "perdre",
+    "en": "to lose",
+    "deck": "Verbs & Actions",
+    "ipa": "/pɛʁdʁ/",
+    "exFr": "Ne perds pas ton billet.",
+    "exEn": "Do not lose your ticket."
+  },
+  {
+    "fr": "gagner",
+    "en": "to win / to earn",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɡa.ɲe/",
+    "exFr": "Notre équipe a gagné.",
+    "exEn": "Our team won."
+  },
+  {
+    "fr": "parler",
+    "en": "to speak / to talk",
+    "deck": "Verbs & Actions",
+    "ipa": "/paʁ.le/",
+    "exFr": "Tu parles très bien français.",
+    "exEn": "You speak French very well."
+  },
+  {
+    "fr": "demander",
+    "en": "to ask",
+    "deck": "Verbs & Actions",
+    "ipa": "/də.mɑ̃.de/",
+    "exFr": "Je vais demander le chemin.",
+    "exEn": "I am going to ask for directions."
+  },
+  {
+    "fr": "répondre",
+    "en": "to answer / to reply",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁe.pɔ̃dʁ/",
+    "exFr": "Il n'a pas encore répondu.",
+    "exEn": "He has not replied yet."
+  },
+  {
+    "fr": "appeler",
+    "en": "to call",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.ple/",
+    "exFr": "Je t'appelle ce soir.",
+    "exEn": "I will call you tonight."
+  },
+  {
+    "fr": "comprendre",
+    "en": "to understand",
+    "deck": "Verbs & Actions",
+    "ipa": "/kɔ̃.pʁɑ̃dʁ/",
+    "exFr": "Je comprends maintenant.",
+    "exEn": "I understand now."
+  },
+  {
+    "fr": "apprendre",
+    "en": "to learn",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.pʁɑ̃dʁ/",
+    "exFr": "J'apprends une nouvelle langue.",
+    "exEn": "I am learning a new language."
+  },
+  {
+    "fr": "enseigner",
+    "en": "to teach",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɑ̃.sɛ.ɲe/",
+    "exFr": "Elle enseigne l'histoire.",
+    "exEn": "She teaches history."
+  },
+  {
+    "fr": "étudier",
+    "en": "to study",
+    "deck": "Verbs & Actions",
+    "ipa": "/e.ty.dje/",
+    "exFr": "Il étudie à l'université.",
+    "exEn": "He studies at the university."
+  },
+  {
+    "fr": "lire",
+    "en": "to read",
+    "deck": "Verbs & Actions",
+    "ipa": "/liʁ/",
+    "exFr": "J'aime lire avant de dormir.",
+    "exEn": "I like to read before sleeping."
+  },
+  {
+    "fr": "écrire",
+    "en": "to write",
+    "deck": "Verbs & Actions",
+    "ipa": "/e.kʁiʁ/",
+    "exFr": "J'écris un message.",
+    "exEn": "I am writing a message."
+  },
+  {
+    "fr": "ouvrir",
+    "en": "to open",
+    "deck": "Verbs & Actions",
+    "ipa": "/u.vʁiʁ/",
+    "exFr": "Ouvre la fenêtre.",
+    "exEn": "Open the window."
+  },
+  {
+    "fr": "fermer",
+    "en": "to close",
+    "deck": "Verbs & Actions",
+    "ipa": "/fɛʁ.me/",
+    "exFr": "Ferme la porte s'il te plaît.",
+    "exEn": "Close the door please."
+  },
+  {
+    "fr": "commencer",
+    "en": "to start / to begin",
+    "deck": "Verbs & Actions",
+    "ipa": "/kɔ.mɑ̃.se/",
+    "exFr": "Le film commence bientôt.",
+    "exEn": "The movie starts soon."
+  },
+  {
+    "fr": "finir",
+    "en": "to finish / to end",
+    "deck": "Verbs & Actions",
+    "ipa": "/fi.niʁ/",
+    "exFr": "J'ai fini mon travail.",
+    "exEn": "I finished my work."
+  },
+  {
+    "fr": "continuer",
+    "en": "to continue",
+    "deck": "Verbs & Actions",
+    "ipa": "/kɔ̃.ti.nɥe/",
+    "exFr": "Continue tout droit.",
+    "exEn": "Continue straight ahead."
+  },
+  {
+    "fr": "arrêter",
+    "en": "to stop",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.ʁɛ.te/",
+    "exFr": "Arrête de parler un instant.",
+    "exEn": "Stop talking for a moment."
+  },
+  {
+    "fr": "travailler",
+    "en": "to work",
+    "deck": "Verbs & Actions",
+    "ipa": "/tʁa.va.je/",
+    "exFr": "Je travaille à Canberra.",
+    "exEn": "I work in Canberra."
+  },
+  {
+    "fr": "jouer",
+    "en": "to play",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʒwe/",
+    "exFr": "Les enfants jouent dehors.",
+    "exEn": "The children are playing outside."
+  },
+  {
+    "fr": "courir",
+    "en": "to run",
+    "deck": "Verbs & Actions",
+    "ipa": "/ku.ʁiʁ/",
+    "exFr": "Je cours trois fois par semaine.",
+    "exEn": "I run three times a week."
+  },
+  {
+    "fr": "marcher",
+    "en": "to walk / to work (function)",
+    "deck": "Verbs & Actions",
+    "ipa": "/maʁ.ʃe/",
+    "exFr": "Nous marchons dans le parc.",
+    "exEn": "We are walking in the park."
+  },
+  {
+    "fr": "nager",
+    "en": "to swim",
+    "deck": "Verbs & Actions",
+    "ipa": "/na.ʒe/",
+    "exFr": "Elle aime nager dans la mer.",
+    "exEn": "She likes to swim in the sea."
+  },
+  {
+    "fr": "voyager",
+    "en": "to travel",
+    "deck": "Verbs & Actions",
+    "ipa": "/vwa.ja.ʒe/",
+    "exFr": "Nous aimons voyager.",
+    "exEn": "We love to travel."
+  },
+  {
+    "fr": "conduire",
+    "en": "to drive",
+    "deck": "Verbs & Actions",
+    "ipa": "/kɔ̃.dɥiʁ/",
+    "exFr": "Tu sais conduire ?",
+    "exEn": "Do you know how to drive?"
+  },
+  {
+    "fr": "monter",
+    "en": "to go up / to get on",
+    "deck": "Verbs & Actions",
+    "ipa": "/mɔ̃.te/",
+    "exFr": "Je monte les escaliers.",
+    "exEn": "I am going up the stairs."
+  },
+  {
+    "fr": "descendre",
+    "en": "to go down / to get off",
+    "deck": "Verbs & Actions",
+    "ipa": "/de.sɑ̃dʁ/",
+    "exFr": "Je descends à l'arrêt suivant.",
+    "exEn": "I am getting off at the next stop."
+  },
+  {
+    "fr": "tomber",
+    "en": "to fall",
+    "deck": "Verbs & Actions",
+    "ipa": "/tɔ̃.be/",
+    "exFr": "Fais attention de ne pas tomber.",
+    "exEn": "Be careful not to fall."
+  },
+  {
+    "fr": "manger",
+    "en": "to eat",
+    "deck": "Verbs & Actions",
+    "ipa": "/mɑ̃.ʒe/",
+    "exFr": "Nous mangeons ensemble.",
+    "exEn": "We are eating together."
+  },
+  {
+    "fr": "boire",
+    "en": "to drink",
+    "deck": "Verbs & Actions",
+    "ipa": "/bwaʁ/",
+    "exFr": "Il boit de l'eau.",
+    "exEn": "He is drinking water."
+  },
+  {
+    "fr": "cuisiner",
+    "en": "to cook",
+    "deck": "Verbs & Actions",
+    "ipa": "/kɥi.zi.ne/",
+    "exFr": "J'adore cuisiner le week-end.",
+    "exEn": "I love cooking on the weekend."
+  },
+  {
+    "fr": "préparer",
+    "en": "to prepare",
+    "deck": "Verbs & Actions",
+    "ipa": "/pʁe.pa.ʁe/",
+    "exFr": "Je prépare le dîner.",
+    "exEn": "I am preparing dinner."
+  },
+  {
+    "fr": "acheter",
+    "en": "to buy",
+    "deck": "Verbs & Actions",
+    "ipa": "/aʃ.te/",
+    "exFr": "Je dois acheter du pain.",
+    "exEn": "I need to buy some bread."
+  },
+  {
+    "fr": "vendre",
+    "en": "to sell",
+    "deck": "Verbs & Actions",
+    "ipa": "/vɑ̃dʁ/",
+    "exFr": "Ils vendent leur voiture.",
+    "exEn": "They are selling their car."
+  },
+  {
+    "fr": "payer",
+    "en": "to pay",
+    "deck": "Verbs & Actions",
+    "ipa": "/pɛ.je/",
+    "exFr": "Je peux payer par carte ?",
+    "exEn": "Can I pay by card?"
+  },
+  {
+    "fr": "coûter",
+    "en": "to cost",
+    "deck": "Verbs & Actions",
+    "ipa": "/ku.te/",
+    "exFr": "Ça coûte dix euros.",
+    "exEn": "It costs ten euros."
+  },
+  {
+    "fr": "aimer",
+    "en": "to like / to love",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛ.me/",
+    "exFr": "J'aime beaucoup cette chanson.",
+    "exEn": "I really like this song."
+  },
+  {
+    "fr": "adorer",
+    "en": "to adore / to love",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.dɔ.ʁe/",
+    "exFr": "J'adore le chocolat.",
+    "exEn": "I love chocolate."
+  },
+  {
+    "fr": "détester",
+    "en": "to hate",
+    "deck": "Verbs & Actions",
+    "ipa": "/de.tɛs.te/",
+    "exFr": "Je déteste la pluie.",
+    "exEn": "I hate the rain."
+  },
+  {
+    "fr": "préférer",
+    "en": "to prefer",
+    "deck": "Verbs & Actions",
+    "ipa": "/pʁe.fe.ʁe/",
+    "exFr": "Je préfère le café au thé.",
+    "exEn": "I prefer coffee to tea."
+  },
+  {
+    "fr": "penser",
+    "en": "to think",
+    "deck": "Verbs & Actions",
+    "ipa": "/pɑ̃.se/",
+    "exFr": "Je pense que c'est une bonne idée.",
+    "exEn": "I think it is a good idea."
+  },
+  {
+    "fr": "croire",
+    "en": "to believe",
+    "deck": "Verbs & Actions",
+    "ipa": "/kʁwaʁ/",
+    "exFr": "Je te crois.",
+    "exEn": "I believe you."
+  },
+  {
+    "fr": "espérer",
+    "en": "to hope",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛs.pe.ʁe/",
+    "exFr": "J'espère qu'il fera beau.",
+    "exEn": "I hope the weather will be nice."
+  },
+  {
+    "fr": "oublier",
+    "en": "to forget",
+    "deck": "Verbs & Actions",
+    "ipa": "/u.bli.je/",
+    "exFr": "N'oublie pas ton parapluie.",
+    "exEn": "Do not forget your umbrella."
+  },
+  {
+    "fr": "se souvenir",
+    "en": "to remember",
+    "deck": "Verbs & Actions",
+    "ipa": "/sə suv.niʁ/",
+    "exFr": "Je me souviens de ce jour.",
+    "exEn": "I remember that day."
+  },
+  {
+    "fr": "dormir",
+    "en": "to sleep",
+    "deck": "Verbs & Actions",
+    "ipa": "/dɔʁ.miʁ/",
+    "exFr": "Le bébé dort profondément.",
+    "exEn": "The baby is sleeping deeply."
+  },
+  {
+    "fr": "se réveiller",
+    "en": "to wake up",
+    "deck": "Verbs & Actions",
+    "ipa": "/sə ʁe.vɛ.je/",
+    "exFr": "Je me réveille à six heures.",
+    "exEn": "I wake up at six o'clock."
+  },
+  {
+    "fr": "se lever",
+    "en": "to get up",
+    "deck": "Verbs & Actions",
+    "ipa": "/sə lə.ve/",
+    "exFr": "Il se lève tôt.",
+    "exEn": "He gets up early."
+  },
+  {
+    "fr": "se coucher",
+    "en": "to go to bed",
+    "deck": "Verbs & Actions",
+    "ipa": "/sə ku.ʃe/",
+    "exFr": "Je me couche vers vingt-deux heures.",
+    "exEn": "I go to bed around ten PM."
+  },
+  {
+    "fr": "se laver",
+    "en": "to wash oneself",
+    "deck": "Verbs & Actions",
+    "ipa": "/sə la.ve/",
+    "exFr": "Lave-toi les mains.",
+    "exEn": "Wash your hands."
+  },
+  {
+    "fr": "s'habiller",
+    "en": "to get dressed",
+    "deck": "Verbs & Actions",
+    "ipa": "/sa.bi.je/",
+    "exFr": "Je m'habille rapidement.",
+    "exEn": "I am getting dressed quickly."
+  },
+  {
+    "fr": "aider",
+    "en": "to help",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛ.de/",
+    "exFr": "Merci de m'aider.",
+    "exEn": "Thanks for helping me."
+  },
+  {
+    "fr": "montrer",
+    "en": "to show",
+    "deck": "Verbs & Actions",
+    "ipa": "/mɔ̃.tʁe/",
+    "exFr": "Montre-moi la photo.",
+    "exEn": "Show me the photo."
+  },
+  {
+    "fr": "expliquer",
+    "en": "to explain",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛk.spli.ke/",
+    "exFr": "Peux-tu m'expliquer ça ?",
+    "exEn": "Can you explain that to me?"
+  },
+  {
+    "fr": "essayer",
+    "en": "to try",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛ.sɛ.je/",
+    "exFr": "J'essaie encore une fois.",
+    "exEn": "I am trying one more time."
+  },
+  {
+    "fr": "réussir",
+    "en": "to succeed",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁe.y.siʁ/",
+    "exFr": "Tu vas réussir.",
+    "exEn": "You are going to succeed."
+  },
+  {
+    "fr": "choisir",
+    "en": "to choose",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʃwa.ziʁ/",
+    "exFr": "C'est difficile de choisir.",
+    "exEn": "It is hard to choose."
+  },
+  {
+    "fr": "décider",
+    "en": "to decide",
+    "deck": "Verbs & Actions",
+    "ipa": "/de.si.de/",
+    "exFr": "Nous devons décider aujourd'hui.",
+    "exEn": "We must decide today."
+  },
+  {
+    "fr": "changer",
+    "en": "to change",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʃɑ̃.ʒe/",
+    "exFr": "Le temps change vite.",
+    "exEn": "The weather changes quickly."
+  },
+  {
+    "fr": "utiliser",
+    "en": "to use",
+    "deck": "Verbs & Actions",
+    "ipa": "/y.ti.li.ze/",
+    "exFr": "J'utilise cette application.",
+    "exEn": "I use this app."
+  },
+  {
+    "fr": "envoyer",
+    "en": "to send",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɑ̃.vwa.je/",
+    "exFr": "Je t'envoie le fichier.",
+    "exEn": "I am sending you the file."
+  },
+  {
+    "fr": "recevoir",
+    "en": "to receive",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁə.sə.vwaʁ/",
+    "exFr": "J'ai reçu ton email.",
+    "exEn": "I received your email."
+  },
+  {
+    "fr": "attendre",
+    "en": "to wait for",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.tɑ̃dʁ/",
+    "exFr": "J'attends le bus.",
+    "exEn": "I am waiting for the bus."
+  },
+  {
+    "fr": "rencontrer",
+    "en": "to meet",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁɑ̃.kɔ̃.tʁe/",
+    "exFr": "Ravi de vous rencontrer.",
+    "exEn": "Nice to meet you."
+  },
+  {
+    "fr": "inviter",
+    "en": "to invite",
+    "deck": "Verbs & Actions",
+    "ipa": "/ɛ̃.vi.te/",
+    "exFr": "Ils nous ont invités à dîner.",
+    "exEn": "They invited us to dinner."
+  },
+  {
+    "fr": "vivre",
+    "en": "to live",
+    "deck": "Verbs & Actions",
+    "ipa": "/vivʁ/",
+    "exFr": "Il vit en France.",
+    "exEn": "He lives in France."
+  },
+  {
+    "fr": "habiter",
+    "en": "to live in / reside",
+    "deck": "Verbs & Actions",
+    "ipa": "/a.bi.te/",
+    "exFr": "J'habite près du parc.",
+    "exEn": "I live near the park."
+  },
+  {
+    "fr": "naître",
+    "en": "to be born",
+    "deck": "Verbs & Actions",
+    "ipa": "/nɛtʁ/",
+    "exFr": "Elle est née en novembre.",
+    "exEn": "She was born in November."
+  },
+  {
+    "fr": "mourir",
+    "en": "to die",
+    "deck": "Verbs & Actions",
+    "ipa": "/mu.ʁiʁ/",
+    "exFr": "Les fleurs vont mourir sans eau.",
+    "exEn": "The flowers will die without water."
+  },
+  {
+    "fr": "rire",
+    "en": "to laugh",
+    "deck": "Verbs & Actions",
+    "ipa": "/ʁiʁ/",
+    "exFr": "Nous avons beaucoup ri.",
+    "exEn": "We laughed a lot."
+  },
+  {
+    "fr": "pleurer",
+    "en": "to cry",
+    "deck": "Verbs & Actions",
+    "ipa": "/plœ.ʁe/",
+    "exFr": "Ne pleure pas.",
+    "exEn": "Do not cry."
+  },
+  {
+    "fr": "grand",
+    "en": "big / tall",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɡʁɑ̃/",
+    "exFr": "Il a un grand jardin.",
+    "exEn": "He has a big garden."
+  },
+  {
+    "fr": "petit",
+    "en": "small / little",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pə.ti/",
+    "exFr": "Un petit café merci.",
+    "exEn": "A small coffee thanks."
+  },
+  {
+    "fr": "bon",
+    "en": "good",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/bɔ̃/",
+    "exFr": "C'est une bonne idée.",
+    "exEn": "That is a good idea."
+  },
+  {
+    "fr": "mauvais",
+    "en": "bad",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/mo.vɛ/",
+    "exFr": "Il fait mauvais temps.",
+    "exEn": "The weather is bad."
+  },
+  {
+    "fr": "nouveau",
+    "en": "new",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/nu.vo/",
+    "exFr": "J'ai un nouveau projet.",
+    "exEn": "I have a new project."
+  },
+  {
+    "fr": "vieux",
+    "en": "old",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/vjø/",
+    "exFr": "C'est un vieux livre.",
+    "exEn": "It is an old book."
+  },
+  {
+    "fr": "jeune",
+    "en": "young",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʒœn/",
+    "exFr": "Elle est très jeune.",
+    "exEn": "She is very young."
+  },
+  {
+    "fr": "beau",
+    "en": "beautiful / handsome",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/bo/",
+    "exFr": "Quel beau paysage !",
+    "exEn": "What a beautiful landscape!"
+  },
+  {
+    "fr": "joli",
+    "en": "pretty",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʒɔ.li/",
+    "exFr": "C'est une jolie fleur.",
+    "exEn": "It is a pretty flower."
+  },
+  {
+    "fr": "laid",
+    "en": "ugly",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/lɛ/",
+    "exFr": "Ce bâtiment est laid.",
+    "exEn": "That building is ugly."
+  },
+  {
+    "fr": "facile",
+    "en": "easy",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fa.sil/",
+    "exFr": "L'exercice est facile.",
+    "exEn": "The exercise is easy."
+  },
+  {
+    "fr": "difficile",
+    "en": "difficult / hard",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/di.fi.sil/",
+    "exFr": "C'est parfois difficile.",
+    "exEn": "It is sometimes difficult."
+  },
+  {
+    "fr": "rapide",
+    "en": "fast / quick",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʁa.pid/",
+    "exFr": "Le train est rapide.",
+    "exEn": "The train is fast."
+  },
+  {
+    "fr": "lent",
+    "en": "slow",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/lɑ̃/",
+    "exFr": "Ce bus est très lent.",
+    "exEn": "This bus is very slow."
+  },
+  {
+    "fr": "chaud",
+    "en": "hot / warm",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʃo/",
+    "exFr": "Le thé est chaud.",
+    "exEn": "The tea is hot."
+  },
+  {
+    "fr": "froid",
+    "en": "cold",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fʁwa/",
+    "exFr": "L'eau est froide.",
+    "exEn": "The water is cold."
+  },
+  {
+    "fr": "frais",
+    "en": "fresh / cool",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fʁɛ/",
+    "exFr": "L'air du matin est frais.",
+    "exEn": "The morning air is cool."
+  },
+  {
+    "fr": "sec",
+    "en": "dry",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/sɛk/",
+    "exFr": "Le linge est sec.",
+    "exEn": "The laundry is dry."
+  },
+  {
+    "fr": "mouillé",
+    "en": "wet",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/mu.je/",
+    "exFr": "Mes chaussures sont mouillées.",
+    "exEn": "My shoes are wet."
+  },
+  {
+    "fr": "propre",
+    "en": "clean / own",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pʁɔpʁ/",
+    "exFr": "La cuisine est propre.",
+    "exEn": "The kitchen is clean."
+  },
+  {
+    "fr": "sale",
+    "en": "dirty",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/sal/",
+    "exFr": "Le sol est sale.",
+    "exEn": "The floor is dirty."
+  },
+  {
+    "fr": "plein",
+    "en": "full",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/plɛ̃/",
+    "exFr": "Le verre est plein.",
+    "exEn": "The glass is full."
+  },
+  {
+    "fr": "vide",
+    "en": "empty",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/vid/",
+    "exFr": "La boîte est vide.",
+    "exEn": "The box is empty."
+  },
+  {
+    "fr": "ouvert",
+    "en": "open",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/u.vɛʁ/",
+    "exFr": "La porte est ouverte.",
+    "exEn": "The door is open."
+  },
+  {
+    "fr": "fermé",
+    "en": "closed",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fɛʁ.me/",
+    "exFr": "Le magasin est fermé.",
+    "exEn": "The shop is closed."
+  },
+  {
+    "fr": "lourd",
+    "en": "heavy",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/luʁ/",
+    "exFr": "Ce sac est lourd.",
+    "exEn": "This bag is heavy."
+  },
+  {
+    "fr": "léger",
+    "en": "light (weight)",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/le.ʒe/",
+    "exFr": "Cette veste est légère.",
+    "exEn": "This jacket is light."
+  },
+  {
+    "fr": "dur",
+    "en": "hard / tough",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/dyʁ/",
+    "exFr": "Le pain est dur.",
+    "exEn": "The bread is hard."
+  },
+  {
+    "fr": "doux",
+    "en": "soft / sweet / mild",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/du/",
+    "exFr": "Ce pull est doux.",
+    "exEn": "This sweater is soft."
+  },
+  {
+    "fr": "fort",
+    "en": "strong / loud",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fɔʁ/",
+    "exFr": "Le vent est fort.",
+    "exEn": "The wind is strong."
+  },
+  {
+    "fr": "faible",
+    "en": "weak",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fɛbl/",
+    "exFr": "Le signal est faible.",
+    "exEn": "The signal is weak."
+  },
+  {
+    "fr": "long",
+    "en": "long",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/lɔ̃/",
+    "exFr": "Le trajet est long.",
+    "exEn": "The trip is long."
+  },
+  {
+    "fr": "court",
+    "en": "short (length)",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/kuʁ/",
+    "exFr": "C'est une histoire courte.",
+    "exEn": "It is a short story."
+  },
+  {
+    "fr": "haut",
+    "en": "high / tall",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/o/",
+    "exFr": "La montagne est haute.",
+    "exEn": "The mountain is high."
+  },
+  {
+    "fr": "bas",
+    "en": "low",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ba/",
+    "exFr": "Parle à voix basse.",
+    "exEn": "Speak in a low voice."
+  },
+  {
+    "fr": "large",
+    "en": "wide",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/laʁʒ/",
+    "exFr": "La rue est large.",
+    "exEn": "The street is wide."
+  },
+  {
+    "fr": "étroit",
+    "en": "narrow",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/e.tʁwa/",
+    "exFr": "Le couloir est étroit.",
+    "exEn": "The hallway is narrow."
+  },
+  {
+    "fr": "cher",
+    "en": "expensive / dear",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʃɛʁ/",
+    "exFr": "Ce restaurant est cher.",
+    "exEn": "This restaurant is expensive."
+  },
+  {
+    "fr": "gratuit",
+    "en": "free (no cost)",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɡʁa.tɥi/",
+    "exFr": "L'entrée est gratuite.",
+    "exEn": "Admission is free."
+  },
+  {
+    "fr": "riche",
+    "en": "rich",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʁiʃ/",
+    "exFr": "Il est très riche.",
+    "exEn": "He is very rich."
+  },
+  {
+    "fr": "pauvre",
+    "en": "poor",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/povʁ/",
+    "exFr": "Le pauvre homme a froid.",
+    "exEn": "The poor man is cold."
+  },
+  {
+    "fr": "heureux",
+    "en": "happy",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/œ.ʁø/",
+    "exFr": "Je suis heureux de te voir.",
+    "exEn": "I am happy to see you."
+  },
+  {
+    "fr": "triste",
+    "en": "sad",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/tʁist/",
+    "exFr": "Pourquoi es-tu triste ?",
+    "exEn": "Why are you sad?"
+  },
+  {
+    "fr": "content",
+    "en": "glad / pleased",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/kɔ̃.tɑ̃/",
+    "exFr": "Elle est contente du résultat.",
+    "exEn": "She is pleased with the result."
+  },
+  {
+    "fr": "fâché",
+    "en": "angry",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fa.ʃe/",
+    "exFr": "Il est fâché contre moi.",
+    "exEn": "He is angry with me."
+  },
+  {
+    "fr": "fatigué",
+    "en": "tired",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fa.ti.ɡe/",
+    "exFr": "Je suis fatigué ce soir.",
+    "exEn": "I am tired tonight."
+  },
+  {
+    "fr": "calme",
+    "en": "calm / quiet",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/kalm/",
+    "exFr": "Le lac est calme.",
+    "exEn": "The lake is calm."
+  },
+  {
+    "fr": "bruyant",
+    "en": "noisy",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/bʁɥi.jɑ̃/",
+    "exFr": "La rue est bruyante.",
+    "exEn": "The street is noisy."
+  },
+  {
+    "fr": "gentil",
+    "en": "kind / nice",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʒɑ̃.ti/",
+    "exFr": "Merci tu es très gentil.",
+    "exEn": "Thanks you are very kind."
+  },
+  {
+    "fr": "méchant",
+    "en": "mean / naughty",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/me.ʃɑ̃/",
+    "exFr": "Ce chien n'est pas méchant.",
+    "exEn": "This dog is not mean."
+  },
+  {
+    "fr": "intelligent",
+    "en": "smart / intelligent",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɛ̃.te.li.ʒɑ̃/",
+    "exFr": "C'est un enfant intelligent.",
+    "exEn": "He is a smart child."
+  },
+  {
+    "fr": "drôle",
+    "en": "funny",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/dʁol/",
+    "exFr": "Ce film est drôle.",
+    "exEn": "This movie is funny."
+  },
+  {
+    "fr": "sérieux",
+    "en": "serious",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/se.ʁjø/",
+    "exFr": "Il est toujours sérieux.",
+    "exEn": "He is always serious."
+  },
+  {
+    "fr": "intéressant",
+    "en": "interesting",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɛ̃.te.ʁɛ.sɑ̃/",
+    "exFr": "Ce livre est intéressant.",
+    "exEn": "This book is interesting."
+  },
+  {
+    "fr": "ennuyeux",
+    "en": "boring",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɑ̃.nɥi.jø/",
+    "exFr": "La réunion était ennuyeuse.",
+    "exEn": "The meeting was boring."
+  },
+  {
+    "fr": "important",
+    "en": "important",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɛ̃.pɔʁ.tɑ̃/",
+    "exFr": "C'est un point important.",
+    "exEn": "It is an important point."
+  },
+  {
+    "fr": "nécessaire",
+    "en": "necessary",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ne.sɛ.sɛʁ/",
+    "exFr": "C'est vraiment nécessaire.",
+    "exEn": "It is really necessary."
+  },
+  {
+    "fr": "possible",
+    "en": "possible",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pɔ.sibl/",
+    "exFr": "Tout est possible.",
+    "exEn": "Everything is possible."
+  },
+  {
+    "fr": "impossible",
+    "en": "impossible",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɛ̃.pɔ.sibl/",
+    "exFr": "C'est impossible aujourd'hui.",
+    "exEn": "It is impossible today."
+  },
+  {
+    "fr": "vrai",
+    "en": "true / real",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/vʁɛ/",
+    "exFr": "C'est une histoire vraie.",
+    "exEn": "It is a true story."
+  },
+  {
+    "fr": "faux",
+    "en": "false / wrong",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/fo/",
+    "exFr": "Cette réponse est fausse.",
+    "exEn": "This answer is wrong."
+  },
+  {
+    "fr": "juste",
+    "en": "fair / right / exact",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʒyst/",
+    "exFr": "Ce n'est pas juste.",
+    "exEn": "That is not fair."
+  },
+  {
+    "fr": "sûr",
+    "en": "sure / safe",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/syʁ/",
+    "exFr": "Tu es sûr de toi ?",
+    "exEn": "Are you sure?"
+  },
+  {
+    "fr": "dangereux",
+    "en": "dangerous",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/dɑ̃.ʒʁø/",
+    "exFr": "La route est dangereuse.",
+    "exEn": "The road is dangerous."
+  },
+  {
+    "fr": "prêt",
+    "en": "ready",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pʁɛ/",
+    "exFr": "Nous sommes prêts à partir.",
+    "exEn": "We are ready to leave."
+  },
+  {
+    "fr": "occupé",
+    "en": "busy",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɔ.ky.pe/",
+    "exFr": "Je suis occupé maintenant.",
+    "exEn": "I am busy right now."
+  },
+  {
+    "fr": "libre",
+    "en": "free / available",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/libʁ/",
+    "exFr": "Tu es libre demain ?",
+    "exEn": "Are you free tomorrow?"
+  },
+  {
+    "fr": "seul",
+    "en": "alone / only",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/sœl/",
+    "exFr": "Je suis seul à la maison.",
+    "exEn": "I am alone at home."
+  },
+  {
+    "fr": "ensemble",
+    "en": "together",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɑ̃.sɑ̃bl/",
+    "exFr": "Nous travaillons ensemble.",
+    "exEn": "We work together."
+  },
+  {
+    "fr": "même",
+    "en": "same",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/mɛm/",
+    "exFr": "C'est le même problème.",
+    "exEn": "It is the same problem."
+  },
+  {
+    "fr": "différent",
+    "en": "different",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/di.fe.ʁɑ̃/",
+    "exFr": "Nos avis sont différents.",
+    "exEn": "Our opinions are different."
+  },
+  {
+    "fr": "autre",
+    "en": "other / another",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/otʁ/",
+    "exFr": "Je veux un autre café.",
+    "exEn": "I want another coffee."
+  },
+  {
+    "fr": "premier",
+    "en": "first",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pʁə.mje/",
+    "exFr": "C'est ma première visite.",
+    "exEn": "It is my first visit."
+  },
+  {
+    "fr": "dernier",
+    "en": "last / latest",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/dɛʁ.nje/",
+    "exFr": "Voici le dernier train.",
+    "exEn": "Here is the last train."
+  },
+  {
+    "fr": "prochain",
+    "en": "next",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pʁɔ.ʃɛ̃/",
+    "exFr": "À la semaine prochaine.",
+    "exEn": "See you next week."
+  },
+  {
+    "fr": "précédent",
+    "en": "previous",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/pʁe.se.dɑ̃/",
+    "exFr": "Regarde la page précédente.",
+    "exEn": "Look at the previous page."
+  },
+  {
+    "fr": "tard",
+    "en": "late",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/taʁ/",
+    "exFr": "Il est déjà tard.",
+    "exEn": "It is already late."
+  },
+  {
+    "fr": "tôt",
+    "en": "early",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/to/",
+    "exFr": "Je me lève tôt.",
+    "exEn": "I wake up early."
+  },
+  {
+    "fr": "blanc",
+    "en": "white",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/blɑ̃/",
+    "exFr": "Le mur est blanc.",
+    "exEn": "The wall is white."
+  },
+  {
+    "fr": "noir",
+    "en": "black",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/nwaʁ/",
+    "exFr": "Il porte un pull noir.",
+    "exEn": "He is wearing a black sweater."
+  },
+  {
+    "fr": "rouge",
+    "en": "red",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʁuʒ/",
+    "exFr": "La pomme est rouge.",
+    "exEn": "The apple is red."
+  },
+  {
+    "fr": "bleu",
+    "en": "blue",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/blø/",
+    "exFr": "Le ciel est bleu.",
+    "exEn": "The sky is blue."
+  },
+  {
+    "fr": "vert",
+    "en": "green",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/vɛʁ/",
+    "exFr": "L'herbe est verte.",
+    "exEn": "The grass is green."
+  },
+  {
+    "fr": "jaune",
+    "en": "yellow",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʒon/",
+    "exFr": "Le soleil est jaune.",
+    "exEn": "The sun is yellow."
+  },
+  {
+    "fr": "gris",
+    "en": "grey",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɡʁi/",
+    "exFr": "Le temps est gris.",
+    "exEn": "The weather is grey."
+  },
+  {
+    "fr": "marron",
+    "en": "brown",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ma.ʁɔ̃/",
+    "exFr": "Il a les yeux marron.",
+    "exEn": "He has brown eyes."
+  },
+  {
+    "fr": "orange",
+    "en": "orange",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ɔ.ʁɑ̃ʒ/",
+    "exFr": "Un jus d'orange merci.",
+    "exEn": "An orange juice thanks."
+  },
+  {
+    "fr": "rose",
+    "en": "pink",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ʁoz/",
+    "exFr": "Elle aime le rose.",
+    "exEn": "She likes pink."
+  },
+  {
+    "fr": "clair",
+    "en": "clear / light (color)",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/klɛʁ/",
+    "exFr": "Tout est clair maintenant.",
+    "exEn": "Everything is clear now."
+  },
+  {
+    "fr": "sombre",
+    "en": "dark",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/sɔ̃bʁ/",
+    "exFr": "La pièce est sombre.",
+    "exEn": "The room is dark."
+  },
+  {
+    "fr": "malade",
+    "en": "sick / ill",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ma.lad/",
+    "exFr": "Il est malade aujourd'hui.",
+    "exEn": "He is sick today."
+  },
+  {
+    "fr": "parfait",
+    "en": "perfect",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/paʁ.fɛ/",
+    "exFr": "C'est parfait merci.",
+    "exEn": "That is perfect thanks."
+  },
+  {
+    "fr": "simple",
+    "en": "simple",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/sɛ̃pl/",
+    "exFr": "La recette est simple.",
+    "exEn": "The recipe is simple."
+  },
+  {
+    "fr": "normal",
+    "en": "normal",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/nɔʁ.mal/",
+    "exFr": "C'est tout à fait normal.",
+    "exEn": "It is completely normal."
+  },
+  {
+    "fr": "spécial",
+    "en": "special",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/spe.sjal/",
+    "exFr": "C'est un jour spécial.",
+    "exEn": "It is a special day."
+  },
+  {
+    "fr": "bizarre",
+    "en": "weird / strange",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/bi.zaʁ/",
+    "exFr": "C'est une idée bizarre.",
+    "exEn": "It is a strange idea."
+  },
+  {
+    "fr": "utile",
+    "en": "useful",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/y.til/",
+    "exFr": "Cet outil est très utile.",
+    "exEn": "This tool is very useful."
+  },
+  {
+    "fr": "inutile",
+    "en": "useless",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/i.ny.til/",
+    "exFr": "C'est inutile d'attendre.",
+    "exEn": "It is useless to wait."
+  },
+  {
+    "fr": "agréable",
+    "en": "pleasant / nice",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/a.ɡʁe.abl/",
+    "exFr": "La promenade était agréable.",
+    "exEn": "The walk was pleasant."
+  },
+  {
+    "fr": "magnifique",
+    "en": "magnificent / gorgeous",
+    "deck": "Adjectives & Descriptors",
+    "ipa": "/ma.ɲi.fik/",
+    "exFr": "La vue est magnifique.",
+    "exEn": "The view is gorgeous."
+  },
+  {
+    "fr": "le temps",
+    "en": "time / weather",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə tɑ̃/",
+    "exFr": "Je n'ai pas le temps.",
+    "exEn": "I do not have time."
+  },
+  {
+    "fr": "le jour",
+    "en": "day",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʒuʁ/",
+    "exFr": "C'est un beau jour.",
+    "exEn": "It is a beautiful day."
+  },
+  {
+    "fr": "la nuit",
+    "en": "night",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la nɥi/",
+    "exFr": "La nuit est calme.",
+    "exEn": "The night is quiet."
+  },
+  {
+    "fr": "le matin",
+    "en": "morning",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ma.tɛ̃/",
+    "exFr": "Je cours le matin.",
+    "exEn": "I run in the morning."
+  },
+  {
+    "fr": "l'après-midi",
+    "en": "afternoon",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la.pʁɛ.mi.di/",
+    "exFr": "On se voit cet après-midi.",
+    "exEn": "We will meet this afternoon."
+  },
+  {
+    "fr": "le soir",
+    "en": "evening",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə swaʁ/",
+    "exFr": "Je lis le soir.",
+    "exEn": "I read in the evening."
+  },
+  {
+    "fr": "la semaine",
+    "en": "week",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la sə.mɛn/",
+    "exFr": "Cette semaine est chargée.",
+    "exEn": "This week is busy."
+  },
+  {
+    "fr": "le mois",
+    "en": "month",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə mwa/",
+    "exFr": "Le mois prochain je voyage.",
+    "exEn": "Next month I am traveling."
+  },
+  {
+    "fr": "l'année",
+    "en": "year",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la.ne/",
+    "exFr": "Bonne année à tous.",
+    "exEn": "Happy new year to everyone."
+  },
+  {
+    "fr": "l'heure",
+    "en": "hour / time",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lœʁ/",
+    "exFr": "Quelle heure est-il ?",
+    "exEn": "What time is it?"
+  },
+  {
+    "fr": "la minute",
+    "en": "minute",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la mi.nyt/",
+    "exFr": "Attends une minute.",
+    "exEn": "Wait one minute."
+  },
+  {
+    "fr": "aujourd'hui",
+    "en": "today",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/o.ʒuʁ.dɥi/",
+    "exFr": "Aujourd'hui il fait doux.",
+    "exEn": "Today the weather is mild."
+  },
+  {
+    "fr": "demain",
+    "en": "tomorrow",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/də.mɛ̃/",
+    "exFr": "Demain c'est lundi.",
+    "exEn": "Tomorrow is Monday."
+  },
+  {
+    "fr": "hier",
+    "en": "yesterday",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/jɛʁ/",
+    "exFr": "Hier j'ai couru dix kilomètres.",
+    "exEn": "Yesterday I ran ten kilometers."
+  },
+  {
+    "fr": "la maison",
+    "en": "house / home",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la mɛ.zɔ̃/",
+    "exFr": "La maison est grande.",
+    "exEn": "The house is big."
+  },
+  {
+    "fr": "l'appartement",
+    "en": "apartment",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la.paʁ.tə.mɑ̃/",
+    "exFr": "Leur appartement est lumineux.",
+    "exEn": "Their apartment is bright."
+  },
+  {
+    "fr": "la chambre",
+    "en": "bedroom / room",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la ʃɑ̃bʁ/",
+    "exFr": "La chambre est prête.",
+    "exEn": "The bedroom is ready."
+  },
+  {
+    "fr": "la cuisine",
+    "en": "kitchen",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la kɥi.zin/",
+    "exFr": "Nous cuisinons dans la cuisine.",
+    "exEn": "We cook in the kitchen."
+  },
+  {
+    "fr": "la salle de bain",
+    "en": "bathroom",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la sal də bɛ̃/",
+    "exFr": "La salle de bain est au fond.",
+    "exEn": "The bathroom is at the back."
+  },
+  {
+    "fr": "la porte",
+    "en": "door",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la pɔʁt/",
+    "exFr": "Ferme la porte s'il te plaît.",
+    "exEn": "Close the door please."
+  },
+  {
+    "fr": "la fenêtre",
+    "en": "window",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la fə.nɛtʁ/",
+    "exFr": "Ouvre la fenêtre.",
+    "exEn": "Open the window."
+  },
+  {
+    "fr": "la table",
+    "en": "table",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la tabl/",
+    "exFr": "Le livre est sur la table.",
+    "exEn": "The book is on the table."
+  },
+  {
+    "fr": "la chaise",
+    "en": "chair",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la ʃɛz/",
+    "exFr": "Prends une chaise.",
+    "exEn": "Take a chair."
+  },
+  {
+    "fr": "le lit",
+    "en": "bed",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə li/",
+    "exFr": "Le lit est confortable.",
+    "exEn": "The bed is comfortable."
+  },
+  {
+    "fr": "le jardin",
+    "en": "garden / yard",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʒaʁ.dɛ̃/",
+    "exFr": "Les enfants jouent dans le jardin.",
+    "exEn": "The children play in the garden."
+  },
+  {
+    "fr": "le travail",
+    "en": "work / job",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə tʁa.vaj/",
+    "exFr": "Je commence le travail tôt.",
+    "exEn": "I start work early."
+  },
+  {
+    "fr": "le bureau",
+    "en": "office / desk",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə by.ʁo/",
+    "exFr": "Mon bureau est au deuxième étage.",
+    "exEn": "My office is on the second floor."
+  },
+  {
+    "fr": "l'école",
+    "en": "school",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/le.kɔl/",
+    "exFr": "L'école est près d'ici.",
+    "exEn": "The school is near here."
+  },
+  {
+    "fr": "l'université",
+    "en": "university",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/ly.ni.vɛʁ.si.te/",
+    "exFr": "Elle étudie à l'université.",
+    "exEn": "She studies at university."
+  },
+  {
+    "fr": "l'argent",
+    "en": "money",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/laʁ.ʒɑ̃/",
+    "exFr": "Je n'ai pas d'argent liquide.",
+    "exEn": "I do not have cash."
+  },
+  {
+    "fr": "le prix",
+    "en": "price",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pʁi/",
+    "exFr": "Le prix est raisonnable.",
+    "exEn": "The price is reasonable."
+  },
+  {
+    "fr": "la carte",
+    "en": "card / map / menu",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la kaʁt/",
+    "exFr": "Regarde la carte.",
+    "exEn": "Look at the map."
+  },
+  {
+    "fr": "le téléphone",
+    "en": "phone",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə te.le.fɔn/",
+    "exFr": "Mon téléphone est déchargé.",
+    "exEn": "My phone battery is dead."
+  },
+  {
+    "fr": "l'ordinateur",
+    "en": "computer",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lɔʁ.di.na.tœʁ/",
+    "exFr": "J'allume l'ordinateur.",
+    "exEn": "I turn on the computer."
+  },
+  {
+    "fr": "le livre",
+    "en": "book",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə livʁ/",
+    "exFr": "Ce livre est passionnant.",
+    "exEn": "This book is fascinating."
+  },
+  {
+    "fr": "le journal",
+    "en": "newspaper",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʒuʁ.nal/",
+    "exFr": "Il lit le journal.",
+    "exEn": "He reads the newspaper."
+  },
+  {
+    "fr": "la lettre",
+    "en": "letter",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la lɛtʁ/",
+    "exFr": "J'ai reçu une lettre.",
+    "exEn": "I received a letter."
+  },
+  {
+    "fr": "le sac",
+    "en": "bag",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə sak/",
+    "exFr": "Mon sac est lourd.",
+    "exEn": "My bag is heavy."
+  },
+  {
+    "fr": "la clé",
+    "en": "key",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la kle/",
+    "exFr": "J'ai oublié ma clé.",
+    "exEn": "I forgot my key."
+  },
+  {
+    "fr": "la voiture",
+    "en": "car",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la vwa.tyʁ/",
+    "exFr": "La voiture est garée dehors.",
+    "exEn": "The car is parked outside."
+  },
+  {
+    "fr": "le bus",
+    "en": "bus",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə bys/",
+    "exFr": "Le bus arrive dans cinq minutes.",
+    "exEn": "The bus arrives in five minutes."
+  },
+  {
+    "fr": "le train",
+    "en": "train",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə tʁɛ̃/",
+    "exFr": "Le train est à l'heure.",
+    "exEn": "The train is on time."
+  },
+  {
+    "fr": "l'avion",
+    "en": "airplane",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la.vjɔ̃/",
+    "exFr": "L'avion décolle bientôt.",
+    "exEn": "The plane takes off soon."
+  },
+  {
+    "fr": "le vélo",
+    "en": "bicycle",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ve.lo/",
+    "exFr": "Je vais au travail à vélo.",
+    "exEn": "I cycle to work."
+  },
+  {
+    "fr": "la rue",
+    "en": "street",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la ʁy/",
+    "exFr": "Traverse la rue prudemment.",
+    "exEn": "Cross the street carefully."
+  },
+  {
+    "fr": "la ville",
+    "en": "city / town",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la vil/",
+    "exFr": "C'est une belle ville.",
+    "exEn": "It is a nice city."
+  },
+  {
+    "fr": "le pays",
+    "en": "country",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pɛ.i/",
+    "exFr": "La France est un grand pays.",
+    "exEn": "France is a large country."
+  },
+  {
+    "fr": "le monde",
+    "en": "world",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə mɔ̃d/",
+    "exFr": "Tout le monde est là.",
+    "exEn": "Everyone is here."
+  },
+  {
+    "fr": "la gare",
+    "en": "train station",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la ɡaʁ/",
+    "exFr": "La gare est au centre.",
+    "exEn": "The station is in the center."
+  },
+  {
+    "fr": "l'aéroport",
+    "en": "airport",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la.e.ʁɔ.pɔʁ/",
+    "exFr": "On part à l'aéroport.",
+    "exEn": "We are heading to the airport."
+  },
+  {
+    "fr": "l'hôtel",
+    "en": "hotel",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lo.tɛl/",
+    "exFr": "Notre hôtel est calme.",
+    "exEn": "Our hotel is quiet."
+  },
+  {
+    "fr": "le restaurant",
+    "en": "restaurant",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʁɛs.tɔ.ʁɑ̃/",
+    "exFr": "Ce restaurant est excellent.",
+    "exEn": "This restaurant is excellent."
+  },
+  {
+    "fr": "le magasin",
+    "en": "shop / store",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ma.ɡa.zɛ̃/",
+    "exFr": "Le magasin ferme à huit heures.",
+    "exEn": "The shop closes at eight."
+  },
+  {
+    "fr": "le marché",
+    "en": "market",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə maʁ.ʃe/",
+    "exFr": "J'achète des fruits au marché.",
+    "exEn": "I buy fruit at the market."
+  },
+  {
+    "fr": "l'eau",
+    "en": "water",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lo/",
+    "exFr": "Un verre d'eau s'il vous plaît.",
+    "exEn": "A glass of water please."
+  },
+  {
+    "fr": "le café",
+    "en": "coffee / cafe",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ka.fe/",
+    "exFr": "Je bois un café chaud.",
+    "exEn": "I am drinking a hot coffee."
+  },
+  {
+    "fr": "le thé",
+    "en": "tea",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə te/",
+    "exFr": "Tu veux du thé ?",
+    "exEn": "Do you want some tea?"
+  },
+  {
+    "fr": "le lait",
+    "en": "milk",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə lɛ/",
+    "exFr": "Il y a du lait au frigo.",
+    "exEn": "There is milk in the fridge."
+  },
+  {
+    "fr": "le pain",
+    "en": "bread",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pɛ̃/",
+    "exFr": "J'achète du pain frais.",
+    "exEn": "I buy fresh bread."
+  },
+  {
+    "fr": "le fromage",
+    "en": "cheese",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə fʁɔ.maʒ/",
+    "exFr": "Ce fromage est délicieux.",
+    "exEn": "This cheese is delicious."
+  },
+  {
+    "fr": "la viande",
+    "en": "meat",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la vjɑ̃d/",
+    "exFr": "Nous mangeons de la viande.",
+    "exEn": "We are eating meat."
+  },
+  {
+    "fr": "le poisson",
+    "en": "fish",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pwa.sɔ̃/",
+    "exFr": "Le poisson est frais.",
+    "exEn": "The fish is fresh."
+  },
+  {
+    "fr": "le fruit",
+    "en": "fruit",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə fʁɥi/",
+    "exFr": "Mange un fruit chaque jour.",
+    "exEn": "Eat a fruit every day."
+  },
+  {
+    "fr": "le légume",
+    "en": "vegetable",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə le.ɡym/",
+    "exFr": "J'aime les légumes grillés.",
+    "exEn": "I like grilled vegetables."
+  },
+  {
+    "fr": "la pomme",
+    "en": "apple",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la pɔm/",
+    "exFr": "Elle croque une pomme.",
+    "exEn": "She takes a bite of an apple."
+  },
+  {
+    "fr": "le repas",
+    "en": "meal",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʁə.pa/",
+    "exFr": "Le repas est prêt.",
+    "exEn": "The meal is ready."
+  },
+  {
+    "fr": "le petit déjeuner",
+    "en": "breakfast",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pə.ti de.ʒœ.ne/",
+    "exFr": "Je prends le petit déjeuner à sept heures.",
+    "exEn": "I have breakfast at seven."
+  },
+  {
+    "fr": "le déjeuner",
+    "en": "lunch",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə de.ʒœ.ne/",
+    "exFr": "On déjeune ensemble ?",
+    "exEn": "Shall we have lunch together?"
+  },
+  {
+    "fr": "le dîner",
+    "en": "dinner",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə di.ne/",
+    "exFr": "Le dîner est à dix-neuf heures.",
+    "exEn": "Dinner is at seven PM."
+  },
+  {
+    "fr": "la famille",
+    "en": "family",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la fa.mij/",
+    "exFr": "Ma famille est très unie.",
+    "exEn": "My family is very close."
+  },
+  {
+    "fr": "l'ami",
+    "en": "friend",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la.mi/",
+    "exFr": "Mon ami arrive ce soir.",
+    "exEn": "My friend arrives tonight."
+  },
+  {
+    "fr": "la femme",
+    "en": "woman / wife",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la fam/",
+    "exFr": "C'est une femme brillante.",
+    "exEn": "She is a brilliant woman."
+  },
+  {
+    "fr": "l'homme",
+    "en": "man / husband",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lɔm/",
+    "exFr": "Cet homme est gentil.",
+    "exEn": "That man is kind."
+  },
+  {
+    "fr": "l'enfant",
+    "en": "child",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lɑ̃.fɑ̃/",
+    "exFr": "L'enfant dort.",
+    "exEn": "The child is sleeping."
+  },
+  {
+    "fr": "la fille",
+    "en": "girl / daughter",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la fij/",
+    "exFr": "Notre fille a un an.",
+    "exEn": "Our daughter is one year old."
+  },
+  {
+    "fr": "le fils",
+    "en": "son",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə fis/",
+    "exFr": "Leur fils est grand.",
+    "exEn": "Their son is tall."
+  },
+  {
+    "fr": "le père",
+    "en": "father",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pɛʁ/",
+    "exFr": "Mon père habite loin.",
+    "exEn": "My father lives far away."
+  },
+  {
+    "fr": "la mère",
+    "en": "mother",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la mɛʁ/",
+    "exFr": "Ma mère m'a appelé.",
+    "exEn": "My mother called me."
+  },
+  {
+    "fr": "le frère",
+    "en": "brother",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə fʁɛʁ/",
+    "exFr": "Mon frère joue du piano.",
+    "exEn": "My brother plays piano."
+  },
+  {
+    "fr": "la sœur",
+    "en": "sister",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la sœʁ/",
+    "exFr": "Sa sœur est médecin.",
+    "exEn": "His sister is a doctor."
+  },
+  {
+    "fr": "le chien",
+    "en": "dog",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʃjɛ̃/",
+    "exFr": "Le chien aboie.",
+    "exEn": "The dog is barking."
+  },
+  {
+    "fr": "le chat",
+    "en": "cat",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə ʃa/",
+    "exFr": "Le chat dort sur le canapé.",
+    "exEn": "The cat is sleeping on the sofa."
+  },
+  {
+    "fr": "l'oiseau",
+    "en": "bird",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lwa.zo/",
+    "exFr": "Un oiseau chante dehors.",
+    "exEn": "A bird is singing outside."
+  },
+  {
+    "fr": "le corps",
+    "en": "body",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə kɔʁ/",
+    "exFr": "Repose ton corps.",
+    "exEn": "Rest your body."
+  },
+  {
+    "fr": "la tête",
+    "en": "head",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la tɛt/",
+    "exFr": "J'ai mal à la tête.",
+    "exEn": "I have a headache."
+  },
+  {
+    "fr": "la main",
+    "en": "hand",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la mɛ̃/",
+    "exFr": "Donne-moi la main.",
+    "exEn": "Give me your hand."
+  },
+  {
+    "fr": "le pied",
+    "en": "foot",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə pje/",
+    "exFr": "J'ai mal au pied.",
+    "exEn": "My foot hurts."
+  },
+  {
+    "fr": "l'œil",
+    "en": "eye",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lœj/",
+    "exFr": "Ferme les yeux.",
+    "exEn": "Close your eyes."
+  },
+  {
+    "fr": "le cœur",
+    "en": "heart",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə kœʁ/",
+    "exFr": "Mon cœur bat vite.",
+    "exEn": "My heart is beating fast."
+  },
+  {
+    "fr": "la santé",
+    "en": "health",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la sɑ̃.te/",
+    "exFr": "La santé avant tout.",
+    "exEn": "Health above all."
+  },
+  {
+    "fr": "le médecin",
+    "en": "doctor",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə med.sɛ̃/",
+    "exFr": "Appelle le médecin.",
+    "exEn": "Call the doctor."
+  },
+  {
+    "fr": "la pharmacie",
+    "en": "pharmacy",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la faʁ.ma.si/",
+    "exFr": "La pharmacie est ouverte.",
+    "exEn": "The pharmacy is open."
+  },
+  {
+    "fr": "le médicament",
+    "en": "medicine",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə me.di.ka.mɑ̃/",
+    "exFr": "Prends ce médicament.",
+    "exEn": "Take this medicine."
+  },
+  {
+    "fr": "le soleil",
+    "en": "sun",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə sɔ.lɛj/",
+    "exFr": "Le soleil brille.",
+    "exEn": "The sun is shining."
+  },
+  {
+    "fr": "la pluie",
+    "en": "rain",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la pɥi/",
+    "exFr": "La pluie tombe.",
+    "exEn": "The rain is falling."
+  },
+  {
+    "fr": "le vent",
+    "en": "wind",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/lə vɑ̃/",
+    "exFr": "Le vent est fort.",
+    "exEn": "The wind is strong."
+  },
+  {
+    "fr": "l'arbre",
+    "en": "tree",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/laʁbʁ/",
+    "exFr": "Cet arbre est vieux.",
+    "exEn": "This tree is old."
+  },
+  {
+    "fr": "la fleur",
+    "en": "flower",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la flœʁ/",
+    "exFr": "Les fleurs sentent bon.",
+    "exEn": "The flowers smell nice."
+  },
+  {
+    "fr": "la mer",
+    "en": "sea",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la mɛʁ/",
+    "exFr": "La mer est bleue.",
+    "exEn": "The sea is blue."
+  },
+  {
+    "fr": "la montagne",
+    "en": "mountain",
+    "deck": "Nouns & Daily Life",
+    "ipa": "/la mɔ̃.taɲ/",
+    "exFr": "La montagne est enneigée.",
+    "exEn": "The mountain is snow-covered."
+  },
+  {
+    "fr": "et",
+    "en": "and",
+    "deck": "Connectors & Phrases",
+    "ipa": "/e/",
+    "exFr": "Un café et un croissant.",
+    "exEn": "A coffee and a croissant."
+  },
+  {
+    "fr": "ou",
+    "en": "or",
+    "deck": "Connectors & Phrases",
+    "ipa": "/u/",
+    "exFr": "Thé ou café ?",
+    "exEn": "Tea or coffee?"
+  },
+  {
+    "fr": "mais",
+    "en": "but",
+    "deck": "Connectors & Phrases",
+    "ipa": "/mɛ/",
+    "exFr": "Je suis fatigué mais heureux.",
+    "exEn": "I am tired but happy."
+  },
+  {
+    "fr": "donc",
+    "en": "so / therefore",
+    "deck": "Connectors & Phrases",
+    "ipa": "/dɔ̃k/",
+    "exFr": "Il pleut donc je prends un parapluie.",
+    "exEn": "It is raining so I am taking an umbrella."
+  },
+  {
+    "fr": "car",
+    "en": "because / for (formal)",
+    "deck": "Connectors & Phrases",
+    "ipa": "/kaʁ/",
+    "exFr": "Je reste car il est tard.",
+    "exEn": "I am staying because it is late."
+  },
+  {
+    "fr": "parce que",
+    "en": "because",
+    "deck": "Connectors & Phrases",
+    "ipa": "/paʁs kə/",
+    "exFr": "Je pars parce que je suis pressé.",
+    "exEn": "I am leaving because I am in a hurry."
+  },
+  {
+    "fr": "puisque",
+    "en": "since / seeing that",
+    "deck": "Connectors & Phrases",
+    "ipa": "/pɥisk/",
+    "exFr": "Puisque tu es là aide-moi.",
+    "exEn": "Since you are here help me."
+  },
+  {
+    "fr": "si",
+    "en": "if",
+    "deck": "Connectors & Phrases",
+    "ipa": "/si/",
+    "exFr": "Si tu veux on peut partir.",
+    "exEn": "If you want we can leave."
+  },
+  {
+    "fr": "quand",
+    "en": "when",
+    "deck": "Connectors & Phrases",
+    "ipa": "/kɑ̃/",
+    "exFr": "Appelle-moi quand tu arrives.",
+    "exEn": "Call me when you arrive."
+  },
+  {
+    "fr": "lorsque",
+    "en": "when (formal)",
+    "deck": "Connectors & Phrases",
+    "ipa": "/lɔʁsk/",
+    "exFr": "Lorsque j'étais petit j'habitais ici.",
+    "exEn": "When I was little I lived here."
+  },
+  {
+    "fr": "pendant",
+    "en": "during / for",
+    "deck": "Connectors & Phrases",
+    "ipa": "/pɑ̃.dɑ̃/",
+    "exFr": "J'ai lu pendant une heure.",
+    "exEn": "I read for an hour."
+  },
+  {
+    "fr": "pendant que",
+    "en": "while",
+    "deck": "Connectors & Phrases",
+    "ipa": "/pɑ̃.dɑ̃ kə/",
+    "exFr": "Je cuisine pendant que tu mets la table.",
+    "exEn": "I cook while you set the table."
+  },
+  {
+    "fr": "avant",
+    "en": "before",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a.vɑ̃/",
+    "exFr": "Lave-toi les mains avant le repas.",
+    "exEn": "Wash your hands before the meal."
+  },
+  {
+    "fr": "après",
+    "en": "after",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a.pʁɛ/",
+    "exFr": "On se voit après le travail.",
+    "exEn": "See you after work."
+  },
+  {
+    "fr": "depuis",
+    "en": "since / for (time)",
+    "deck": "Connectors & Phrases",
+    "ipa": "/də.pɥi/",
+    "exFr": "J'habite ici depuis deux ans.",
+    "exEn": "I have lived here for two years."
+  },
+  {
+    "fr": "jusqu'à",
+    "en": "until / up to",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ʒys.ka/",
+    "exFr": "Je travaille jusqu'à cinq heures.",
+    "exEn": "I work until five o'clock."
+  },
+  {
+    "fr": "avec",
+    "en": "with",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a.vɛk/",
+    "exFr": "Viens avec nous.",
+    "exEn": "Come with us."
+  },
+  {
+    "fr": "sans",
+    "en": "without",
+    "deck": "Connectors & Phrases",
+    "ipa": "/sɑ̃/",
+    "exFr": "Un thé sans sucre.",
+    "exEn": "A tea without sugar."
+  },
+  {
+    "fr": "pour",
+    "en": "for / in order to",
+    "deck": "Connectors & Phrases",
+    "ipa": "/puʁ/",
+    "exFr": "Ce cadeau est pour toi.",
+    "exEn": "This gift is for you."
+  },
+  {
+    "fr": "par",
+    "en": "by / through",
+    "deck": "Connectors & Phrases",
+    "ipa": "/paʁ/",
+    "exFr": "Nous passons par le parc.",
+    "exEn": "We are going through the park."
+  },
+  {
+    "fr": "sur",
+    "en": "on / upon",
+    "deck": "Connectors & Phrases",
+    "ipa": "/syʁ/",
+    "exFr": "Les clés sont sur la table.",
+    "exEn": "The keys are on the table."
+  },
+  {
+    "fr": "sous",
+    "en": "under",
+    "deck": "Connectors & Phrases",
+    "ipa": "/su/",
+    "exFr": "Le chat est sous la chaise.",
+    "exEn": "The cat is under the chair."
+  },
+  {
+    "fr": "dans",
+    "en": "in / inside",
+    "deck": "Connectors & Phrases",
+    "ipa": "/dɑ̃/",
+    "exFr": "Il est dans la cuisine.",
+    "exEn": "He is in the kitchen."
+  },
+  {
+    "fr": "entre",
+    "en": "between / among",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ɑ̃tʁ/",
+    "exFr": "La banque est entre la poste et le café.",
+    "exEn": "The bank is between the post office and the cafe."
+  },
+  {
+    "fr": "devant",
+    "en": "in front of",
+    "deck": "Connectors & Phrases",
+    "ipa": "/də.vɑ̃/",
+    "exFr": "Attends-moi devant la porte.",
+    "exEn": "Wait for me in front of the door."
+  },
+  {
+    "fr": "derrière",
+    "en": "behind",
+    "deck": "Connectors & Phrases",
+    "ipa": "/dɛ.ʁjɛʁ/",
+    "exFr": "Le jardin est derrière la maison.",
+    "exEn": "The garden is behind the house."
+  },
+  {
+    "fr": "chez",
+    "en": "at the home of / to",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ʃe/",
+    "exFr": "Je vais chez mon ami.",
+    "exEn": "I am going to my friend's house."
+  },
+  {
+    "fr": "vers",
+    "en": "toward / around (time)",
+    "deck": "Connectors & Phrases",
+    "ipa": "/vɛʁ/",
+    "exFr": "On arrive vers midi.",
+    "exEn": "We arrive around noon."
+  },
+  {
+    "fr": "près de",
+    "en": "near / close to",
+    "deck": "Connectors & Phrases",
+    "ipa": "/pʁɛ də/",
+    "exFr": "J'habite près de la gare.",
+    "exEn": "I live near the station."
+  },
+  {
+    "fr": "loin de",
+    "en": "far from",
+    "deck": "Connectors & Phrases",
+    "ipa": "/lwɛ̃ də/",
+    "exFr": "L'aéroport est loin du centre.",
+    "exEn": "The airport is far from the center."
+  },
+  {
+    "fr": "à côté de",
+    "en": "next to",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a ko.te də/",
+    "exFr": "Assieds-toi à côté de moi.",
+    "exEn": "Sit next to me."
+  },
+  {
+    "fr": "en face de",
+    "en": "across from",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ɑ̃ fas də/",
+    "exFr": "La pharmacie est en face de l'école.",
+    "exEn": "The pharmacy is across from the school."
+  },
+  {
+    "fr": "contre",
+    "en": "against",
+    "deck": "Connectors & Phrases",
+    "ipa": "/kɔ̃tʁ/",
+    "exFr": "Il est contre cette idée.",
+    "exEn": "He is against this idea."
+  },
+  {
+    "fr": "malgré",
+    "en": "despite / in spite of",
+    "deck": "Connectors & Phrases",
+    "ipa": "/mal.ɡʁe/",
+    "exFr": "Nous sortons malgré la pluie.",
+    "exEn": "We are going out despite the rain."
+  },
+  {
+    "fr": "sauf",
+    "en": "except",
+    "deck": "Connectors & Phrases",
+    "ipa": "/sof/",
+    "exFr": "Tout le monde est là sauf Paul.",
+    "exEn": "Everyone is here except Paul."
+  },
+  {
+    "fr": "aussi",
+    "en": "also / too",
+    "deck": "Connectors & Phrases",
+    "ipa": "/o.si/",
+    "exFr": "Moi aussi j'aime ça.",
+    "exEn": "Me too I like that."
+  },
+  {
+    "fr": "encore",
+    "en": "still / again / more",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ɑ̃.kɔʁ/",
+    "exFr": "Tu veux encore du pain ?",
+    "exEn": "Do you want more bread?"
+  },
+  {
+    "fr": "toujours",
+    "en": "always / still",
+    "deck": "Connectors & Phrases",
+    "ipa": "/tu.ʒuʁ/",
+    "exFr": "Elle est toujours à l'heure.",
+    "exEn": "She is always on time."
+  },
+  {
+    "fr": "jamais",
+    "en": "never",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ʒa.mɛ/",
+    "exFr": "Je n'oublie jamais.",
+    "exEn": "I never forget."
+  },
+  {
+    "fr": "souvent",
+    "en": "often",
+    "deck": "Connectors & Phrases",
+    "ipa": "/su.vɑ̃/",
+    "exFr": "Nous courons souvent ici.",
+    "exEn": "We often run here."
+  },
+  {
+    "fr": "parfois",
+    "en": "sometimes",
+    "deck": "Connectors & Phrases",
+    "ipa": "/paʁ.fwa/",
+    "exFr": "Parfois je travaille de la maison.",
+    "exEn": "Sometimes I work from home."
+  },
+  {
+    "fr": "rarement",
+    "en": "rarely",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ʁaʁ.mɑ̃/",
+    "exFr": "Il neige rarement ici.",
+    "exEn": "It rarely snows here."
+  },
+  {
+    "fr": "quelquefois",
+    "en": "sometimes / occasionally",
+    "deck": "Connectors & Phrases",
+    "ipa": "/kɛl.kə.fwa/",
+    "exFr": "Quelquefois je bois du thé.",
+    "exEn": "Occasionally I drink tea."
+  },
+  {
+    "fr": "maintenant",
+    "en": "now",
+    "deck": "Connectors & Phrases",
+    "ipa": "/mɛ̃t.nɑ̃/",
+    "exFr": "Je dois partir maintenant.",
+    "exEn": "I must leave now."
+  },
+  {
+    "fr": "bientôt",
+    "en": "soon",
+    "deck": "Connectors & Phrases",
+    "ipa": "/bjɛ̃.to/",
+    "exFr": "Le film commence bientôt.",
+    "exEn": "The movie starts soon."
+  },
+  {
+    "fr": "ensuite",
+    "en": "then / next",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ɑ̃.sɥit/",
+    "exFr": "On mange puis ensuite on sort.",
+    "exEn": "We eat and then we go out."
+  },
+  {
+    "fr": "puis",
+    "en": "then",
+    "deck": "Connectors & Phrases",
+    "ipa": "/pɥi/",
+    "exFr": "Tourne à gauche puis tout droit.",
+    "exEn": "Turn left then straight ahead."
+  },
+  {
+    "fr": "très",
+    "en": "very",
+    "deck": "Connectors & Phrases",
+    "ipa": "/tʁɛ/",
+    "exFr": "Il fait très beau.",
+    "exEn": "The weather is very nice."
+  },
+  {
+    "fr": "trop",
+    "en": "too / too much",
+    "deck": "Connectors & Phrases",
+    "ipa": "/tʁo/",
+    "exFr": "Ce café est trop chaud.",
+    "exEn": "This coffee is too hot."
+  },
+  {
+    "fr": "assez",
+    "en": "enough / quite",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a.se/",
+    "exFr": "J'ai assez de temps.",
+    "exEn": "I have enough time."
+  },
+  {
+    "fr": "beaucoup",
+    "en": "a lot / very much",
+    "deck": "Connectors & Phrases",
+    "ipa": "/bo.ku/",
+    "exFr": "Merci beaucoup.",
+    "exEn": "Thank you very much."
+  },
+  {
+    "fr": "peu",
+    "en": "little / few",
+    "deck": "Connectors & Phrases",
+    "ipa": "/pø/",
+    "exFr": "Il reste peu de lait.",
+    "exEn": "There is little milk left."
+  },
+  {
+    "fr": "un peu",
+    "en": "a little bit",
+    "deck": "Connectors & Phrases",
+    "ipa": "/œ̃ pø/",
+    "exFr": "Je parle un peu français.",
+    "exEn": "I speak a little French."
+  },
+  {
+    "fr": "plus",
+    "en": "more",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ply/",
+    "exFr": "J'en veux plus.",
+    "exEn": "I want more."
+  },
+  {
+    "fr": "moins",
+    "en": "less",
+    "deck": "Connectors & Phrases",
+    "ipa": "/mwɛ̃/",
+    "exFr": "Il fait moins froid aujourd'hui.",
+    "exEn": "It is less cold today."
+  },
+  {
+    "fr": "ici",
+    "en": "here",
+    "deck": "Connectors & Phrases",
+    "ipa": "/i.si/",
+    "exFr": "Viens ici.",
+    "exEn": "Come here."
+  },
+  {
+    "fr": "là",
+    "en": "there",
+    "deck": "Connectors & Phrases",
+    "ipa": "/la/",
+    "exFr": "Pose le sac là.",
+    "exEn": "Put the bag there."
+  },
+  {
+    "fr": "partout",
+    "en": "everywhere",
+    "deck": "Connectors & Phrases",
+    "ipa": "/paʁ.tu/",
+    "exFr": "J'ai cherché partout.",
+    "exEn": "I looked everywhere."
+  },
+  {
+    "fr": "nulle part",
+    "en": "nowhere",
+    "deck": "Connectors & Phrases",
+    "ipa": "/nyl paʁ/",
+    "exFr": "Je ne vais nulle part ce soir.",
+    "exEn": "I am going nowhere tonight."
+  },
+  {
+    "fr": "dedans",
+    "en": "inside",
+    "deck": "Connectors & Phrases",
+    "ipa": "/də.dɑ̃/",
+    "exFr": "Il fait chaud dedans.",
+    "exEn": "It is warm inside."
+  },
+  {
+    "fr": "dehors",
+    "en": "outside",
+    "deck": "Connectors & Phrases",
+    "ipa": "/də.ɔʁ/",
+    "exFr": "Les enfants sont dehors.",
+    "exEn": "The children are outside."
+  },
+  {
+    "fr": "en haut",
+    "en": "upstairs / above",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ɑ̃ o/",
+    "exFr": "Ma chambre est en haut.",
+    "exEn": "My bedroom is upstairs."
+  },
+  {
+    "fr": "en bas",
+    "en": "downstairs / below",
+    "deck": "Connectors & Phrases",
+    "ipa": "/ɑ̃ ba/",
+    "exFr": "Je t'attends en bas.",
+    "exEn": "I am waiting for you downstairs."
+  },
+  {
+    "fr": "à droite",
+    "en": "to the right",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a dʁwat/",
+    "exFr": "Tourne à droite.",
+    "exEn": "Turn right."
+  },
+  {
+    "fr": "à gauche",
+    "en": "to the left",
+    "deck": "Connectors & Phrases",
+    "ipa": "/a ɡoʃ/",
+    "exFr": "La rue est à gauche.",
+    "exEn": "The street is on the left."
+  },
+  {
+    "fr": "tout droit",
+    "en": "straight ahead",
+    "deck": "Connectors & Phrases",
+    "ipa": "/tu dʁwa/",
+    "exFr": "Continue tout droit.",
+    "exEn": "Continue straight ahead."
+  },
+  {
+    "fr": "vite",
+    "en": "quickly / fast",
+    "deck": "Connectors & Phrases",
+    "ipa": "/vit/",
+    "exFr": "Viens vite.",
+    "exEn": "Come quickly."
+  },
+  {
+    "fr": "lentement",
+    "en": "slowly",
+    "deck": "Connectors & Phrases",
+    "ipa": "/lɑ̃t.mɑ̃/",
+    "exFr": "Parle lentement.",
+    "exEn": "Speak slowly."
+  },
+  {
+    "fr": "bien",
+    "en": "well",
+    "deck": "Connectors & Phrases",
+    "ipa": "/bjɛ̃/",
+    "exFr": "Tu chantes bien.",
+    "exEn": "You sing well."
+  },
+  {
+    "fr": "mal",
+    "en": "badly",
+    "deck": "Connectors & Phrases",
+    "ipa": "/mal/",
+    "exFr": "J'ai mal dormi.",
+    "exEn": "I slept badly."
+  },
+  {
+    "fr": "mieux",
+    "en": "better",
+    "deck": "Connectors & Phrases",
+    "ipa": "/mjø/",
+    "exFr": "Ça va mieux merci.",
+    "exEn": "Things are better thanks."
+  },
+  {
+    "fr": "zéro",
+    "en": "zero",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ze.ʁo/",
+    "exFr": "Il fait zéro degré.",
+    "exEn": "It is zero degrees."
+  },
+  {
+    "fr": "un",
+    "en": "one",
+    "deck": "Numbers & Quantities",
+    "ipa": "/œ̃/",
+    "exFr": "J'ai un chien.",
+    "exEn": "I have one dog."
+  },
+  {
+    "fr": "deux",
+    "en": "two",
+    "deck": "Numbers & Quantities",
+    "ipa": "/dø/",
+    "exFr": "Deux cafés s'il vous plaît.",
+    "exEn": "Two coffees please."
+  },
+  {
+    "fr": "trois",
+    "en": "three",
+    "deck": "Numbers & Quantities",
+    "ipa": "/tʁwa/",
+    "exFr": "Il est trois heures.",
+    "exEn": "It is three o'clock."
+  },
+  {
+    "fr": "quatre",
+    "en": "four",
+    "deck": "Numbers & Quantities",
+    "ipa": "/katʁ/",
+    "exFr": "Nous sommes quatre.",
+    "exEn": "There are four of us."
+  },
+  {
+    "fr": "cinq",
+    "en": "five",
+    "deck": "Numbers & Quantities",
+    "ipa": "/sɛ̃k/",
+    "exFr": "Dans cinq minutes.",
+    "exEn": "In five minutes."
+  },
+  {
+    "fr": "six",
+    "en": "six",
+    "deck": "Numbers & Quantities",
+    "ipa": "/sis/",
+    "exFr": "Il a six ans.",
+    "exEn": "He is six years old."
+  },
+  {
+    "fr": "sept",
+    "en": "seven",
+    "deck": "Numbers & Quantities",
+    "ipa": "/sɛt/",
+    "exFr": "Il y a sept jours dans la semaine.",
+    "exEn": "There are seven days in a week."
+  },
+  {
+    "fr": "huit",
+    "en": "eight",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ɥit/",
+    "exFr": "Je commence à huit heures.",
+    "exEn": "I start at eight o'clock."
+  },
+  {
+    "fr": "neuf",
+    "en": "nine",
+    "deck": "Numbers & Quantities",
+    "ipa": "/nœf/",
+    "exFr": "Le magasin ouvre à neuf heures.",
+    "exEn": "The shop opens at nine o'clock."
+  },
+  {
+    "fr": "dix",
+    "en": "ten",
+    "deck": "Numbers & Quantities",
+    "ipa": "/dis/",
+    "exFr": "J'ai couru dix kilomètres.",
+    "exEn": "I ran ten kilometers."
+  },
+  {
+    "fr": "onze",
+    "en": "eleven",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ɔ̃z/",
+    "exFr": "Il est onze heures.",
+    "exEn": "It is eleven o'clock."
+  },
+  {
+    "fr": "douze",
+    "en": "twelve",
+    "deck": "Numbers & Quantities",
+    "ipa": "/duz/",
+    "exFr": "Il y a douze mois dans l'année.",
+    "exEn": "There are twelve months in a year."
+  },
+  {
+    "fr": "treize",
+    "en": "thirteen",
+    "deck": "Numbers & Quantities",
+    "ipa": "/tʁɛz/",
+    "exFr": "Le numéro treize.",
+    "exEn": "Number thirteen."
+  },
+  {
+    "fr": "quatorze",
+    "en": "fourteen",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ka.tɔʁz/",
+    "exFr": "J'ai quatorze pages à lire.",
+    "exEn": "I have fourteen pages to read."
+  },
+  {
+    "fr": "quinze",
+    "en": "fifteen",
+    "deck": "Numbers & Quantities",
+    "ipa": "/kɛ̃z/",
+    "exFr": "Attends quinze minutes.",
+    "exEn": "Wait fifteen minutes."
+  },
+  {
+    "fr": "seize",
+    "en": "sixteen",
+    "deck": "Numbers & Quantities",
+    "ipa": "/sɛz/",
+    "exFr": "Il a seize ans.",
+    "exEn": "He is sixteen years old."
+  },
+  {
+    "fr": "vingt",
+    "en": "twenty",
+    "deck": "Numbers & Quantities",
+    "ipa": "/vɛ̃/",
+    "exFr": "Ça coûte vingt euros.",
+    "exEn": "It costs twenty euros."
+  },
+  {
+    "fr": "trente",
+    "en": "thirty",
+    "deck": "Numbers & Quantities",
+    "ipa": "/tʁɑ̃t/",
+    "exFr": "Dans trente minutes.",
+    "exEn": "In thirty minutes."
+  },
+  {
+    "fr": "quarante",
+    "en": "forty",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ka.ʁɑ̃t/",
+    "exFr": "Il court quarante minutes.",
+    "exEn": "He runs for forty minutes."
+  },
+  {
+    "fr": "cinquante",
+    "en": "fifty",
+    "deck": "Numbers & Quantities",
+    "ipa": "/sɛ̃.kɑ̃t/",
+    "exFr": "Cinquante pour cent.",
+    "exEn": "Fifty percent."
+  },
+  {
+    "fr": "soixante",
+    "en": "sixty",
+    "deck": "Numbers & Quantities",
+    "ipa": "/swa.sɑ̃t/",
+    "exFr": "Soixante secondes font une minute.",
+    "exEn": "Sixty seconds make a minute."
+  },
+  {
+    "fr": "cent",
+    "en": "one hundred",
+    "deck": "Numbers & Quantities",
+    "ipa": "/sɑ̃/",
+    "exFr": "Cent pour cent d'accord.",
+    "exEn": "One hundred percent agreed."
+  },
+  {
+    "fr": "mille",
+    "en": "one thousand",
+    "deck": "Numbers & Quantities",
+    "ipa": "/mil/",
+    "exFr": "Mille mots en français.",
+    "exEn": "One thousand words in French."
+  },
+  {
+    "fr": "million",
+    "en": "million",
+    "deck": "Numbers & Quantities",
+    "ipa": "/mi.ljɔ̃/",
+    "exFr": "Un million d'euros.",
+    "exEn": "One million euros."
+  },
+  {
+    "fr": "la moitié",
+    "en": "half",
+    "deck": "Numbers & Quantities",
+    "ipa": "/la mwa.tje/",
+    "exFr": "J'ai lu la moitié du livre.",
+    "exEn": "I read half of the book."
+  },
+  {
+    "fr": "le quart",
+    "en": "quarter",
+    "deck": "Numbers & Quantities",
+    "ipa": "/lə kaʁ/",
+    "exFr": "Un quart d'heure.",
+    "exEn": "A quarter of an hour."
+  },
+  {
+    "fr": "chaque",
+    "en": "each / every",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ʃak/",
+    "exFr": "Je cours chaque matin.",
+    "exEn": "I run every morning."
+  },
+  {
+    "fr": "plusieurs",
+    "en": "several",
+    "deck": "Numbers & Quantities",
+    "ipa": "/ply.zjœʁ/",
+    "exFr": "J'ai plusieurs questions.",
+    "exEn": "I have several questions."
+  }
+]
