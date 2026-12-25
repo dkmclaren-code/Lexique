@@ -518,7 +518,7 @@
       { fr: "aussi", en: "also / too", deck: "Connectors & Phrases", ipa: "/o.si/", exFr: "Moi aussi, j'aime ça.", exEn: "Me too, I like that." }
     ];
 
-    const STORAGE_WORDS_KEY = "lexique1000_words_v2";
+    const STORAGE_WORDS_KEY = "lexique1000_words_v3";
     const STORAGE_PROGRESS_KEY = "lexique1000_progress_v1";
     const STORAGE_STREAK_KEY = "lexique1000_streak_v1";
 
@@ -569,19 +569,27 @@
       return merged;
     }
 
+    function extractWordsPayload(data) {
+      if (Array.isArray(data)) return data;
+      if (data && Array.isArray(data.entries)) return data.entries;
+      if (data && Array.isArray(data.words)) return data.words;
+      return [];
+    }
+
     function saveWords() {
       localStorage.setItem(STORAGE_WORDS_KEY, JSON.stringify(words));
     }
 
     async function loadInitialWords() {
       localStorage.removeItem("lexique1000_words_v1");
+      localStorage.removeItem("lexique1000_words_v2");
 
       let cachedWords = [];
       const cachedRaw = localStorage.getItem(STORAGE_WORDS_KEY);
       if (cachedRaw) {
         try {
           const parsed = JSON.parse(cachedRaw);
-          if (Array.isArray(parsed)) cachedWords = parsed;
+          cachedWords = extractWordsPayload(parsed);
         } catch (_) {}
       }
 
@@ -590,7 +598,7 @@
         const res = await fetch(`./words.json?t=${Date.now()}`, { cache: "no-store" });
         if (res.ok) {
           const data = await res.json();
-          if (Array.isArray(data)) remoteWords = data;
+          remoteWords = extractWordsPayload(data);
         }
       } catch (_) {}
 
@@ -852,9 +860,9 @@
     function parseImportText(raw) {
       const trimmed = raw.trim();
       if (!trimmed) return [];
-      if (trimmed.startsWith("[")) {
-        const arr = JSON.parse(trimmed);
-        return arr.map(normalizeWord).filter(Boolean);
+      if (trimmed.startsWith("[") || trimmed.startsWith("{")) {
+        const parsed = JSON.parse(trimmed);
+        return extractWordsPayload(parsed).map(normalizeWord).filter(Boolean);
       }
       return trimmed.split(/\r?\n/).map((line) => {
         const sep = line.includes("\t") ? "\t" : ",";
@@ -976,4 +984,4 @@
     })();
   </script>
 </body>
-</html>6
+</html>
