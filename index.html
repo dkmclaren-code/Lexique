@@ -537,6 +537,35 @@
     let quizTotalCount = 0;
     let quizAnswered = false;
 
+    const STREAK_GOAL = 5;
+const MACRODROID_WEBHOOK_URL = "https://trigger.macrodroid.com/YOUR-ID/lexique-done"; // replace with your actual URL
+let sessionCorrect = 0;
+
+function notifyMacroDroidStreak() {
+  const today = todayKey();
+  const storageKey = `lexique_streak_sent_${today}`;
+  if (localStorage.getItem(storageKey)) return;
+
+  localStorage.setItem(storageKey, "1");
+
+  fetch(MACRODROID_WEBHOOK_URL, {
+    method: "POST",
+    mode: "no-cors",
+    keepalive: true,
+    body: JSON.stringify({ date: today, correct: sessionCorrect })
+  }).catch(() => {
+    localStorage.removeItem(storageKey);
+  });
+}
+
+function recordQuizCorrect() {
+  sessionCorrect += 1;
+  if (sessionCorrect >= STREAK_GOAL) {
+    notifyMacroDroidStreak();
+  }
+}
+quizCorrectCount += 1;
+recordQuizCorrect();
     const $ = (id) => document.getElementById(id);
 
     function normalizeWord(item) {
